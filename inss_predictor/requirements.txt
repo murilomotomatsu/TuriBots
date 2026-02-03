@@ -1,0 +1,15 @@
+# INSS Predictor - Dependências
+
+# Core
+pydantic>=2.0
+
+# Data processing
+pandas>=2.0
+
+# ML (opcional, funciona sem)
+scikit-learn>=1.0
+numpy>=1.20
+
+# Opcional: modelos mais avançados
+# lightgbm>=3.0
+# xgboost>=1.5
