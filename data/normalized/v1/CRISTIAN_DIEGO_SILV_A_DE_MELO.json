@@ -1,0 +1,5980 @@
+{
+  "schema_version": "v1",
+  "case_id": "CRISTIAN_DIEGO_SILV_A_DE_MELO",
+  "pessoa": {
+    "nome": "CRISTIAN DIEGO SILV A DE MELO",
+    "cpf": "38345711804",
+    "nit": "454",
+    "data_nascimento": "17/05/1990",
+    "nome_mae": null,
+    "nits_adicionais": []
+  },
+  "periodo_analise": {
+    "inicio": "2020-10",
+    "fim": "2025-09"
+  },
+  "fontes_pagadoras": [
+    {
+      "nome": null,
+      "cnpj_cpf": "52705936000545",
+      "fpas": null,
+      "categoria": null,
+      "tipo_filiado": "empregado",
+      "nit": null
+    },
+    {
+      "nome": null,
+      "cnpj_cpf": "58195413001805",
+      "fpas": null,
+      "categoria": null,
+      "tipo_filiado": "empregado",
+      "nit": null
+    },
+    {
+      "nome": null,
+      "cnpj_cpf": "00508496000109",
+      "fpas": null,
+      "categoria": null,
+      "tipo_filiado": "contribuinte_individual",
+      "nit": null
+    },
+    {
+      "nome": null,
+      "cnpj_cpf": "43964931000112",
+      "fpas": null,
+      "categoria": null,
+      "tipo_filiado": "empregado",
+      "nit": null
+    },
+    {
+      "nome": null,
+      "cnpj_cpf": "14986862000140",
+      "fpas": null,
+      "categoria": null,
+      "tipo_filiado": "empregado",
+      "nit": null
+    },
+    {
+      "nome": null,
+      "cnpj_cpf": "45276128000110",
+      "fpas": null,
+      "categoria": null,
+      "tipo_filiado": "contribuinte_individual",
+      "nit": null
+    },
+    {
+      "nome": "A \nMATERNIDADE GOTA",
+      "cnpj_cpf": "14986862000140",
+      "fpas": null,
+      "categoria": 1,
+      "tipo_filiado": "desconhecido",
+      "nit": "1.643.454.705-7"
+    },
+    {
+      "nome": "MUNICIPIO DE ARARAQUARA",
+      "cnpj_cpf": "45276128000110",
+      "fpas": null,
+      "categoria": 1,
+      "tipo_filiado": "desconhecido",
+      "nit": "1.643.454.705-7"
+    }
+  ],
+  "contribuicoes_cnis": [
+    {
+      "competencia": "2006-05",
+      "competencia_raw": "05/2006",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 155.7,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2006-06",
+      "competencia_raw": "06/2006",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 321.78,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2006-07",
+      "competencia_raw": "07/2006",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 321.78,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2006-08",
+      "competencia_raw": "08/2006",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 321.78,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2006-09",
+      "competencia_raw": "09/2006",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 349.24,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2006-10",
+      "competencia_raw": "10/2006",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 626.6,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2006-11",
+      "competencia_raw": "11/2006",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 592.41,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2006-12",
+      "competencia_raw": "12/2006",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 677.82,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2007-01",
+      "competencia_raw": "01/2007",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 520.14,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2007-02",
+      "competencia_raw": "02/2007",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 504.38,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2007-03",
+      "competencia_raw": "03/2007",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 523.3,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2007-04",
+      "competencia_raw": "04/2007",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 520.25,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2007-05",
+      "competencia_raw": "05/2007",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 565.42,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2007-06",
+      "competencia_raw": "06/2007",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 633.12,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2007-07",
+      "competencia_raw": "07/2007",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 589.99,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2007-08",
+      "competencia_raw": "08/2007",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 656.01,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2007-09",
+      "competencia_raw": "09/2007",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 606.74,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2007-10",
+      "competencia_raw": "10/2007",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 586.29,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2007-11",
+      "competencia_raw": "11/2007",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 717.07,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2007-12",
+      "competencia_raw": "12/2007",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 753.07,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2008-01",
+      "competencia_raw": "01/2008",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 544.03,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2008-02",
+      "competencia_raw": "02/2008",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 558.97,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2008-03",
+      "competencia_raw": "03/2008",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 618.62,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2008-04",
+      "competencia_raw": "04/2008",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 620.62,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2008-05",
+      "competencia_raw": "05/2008",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 601.71,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2008-06",
+      "competencia_raw": "06/2008",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 676.32,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2008-07",
+      "competencia_raw": "07/2008",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 620.0,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2008-08",
+      "competencia_raw": "08/2008",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 584.8,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2008-09",
+      "competencia_raw": "09/2008",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 647.89,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2008-10",
+      "competencia_raw": "10/2008",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 617.29,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2008-11",
+      "competencia_raw": "11/2008",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 741.14,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2008-12",
+      "competencia_raw": "12/2008",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 801.04,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2009-01",
+      "competencia_raw": "01/2009",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 765.69,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2009-02",
+      "competencia_raw": "02/2009",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 586.01,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2009-03",
+      "competencia_raw": "03/2009",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 582.14,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2009-04",
+      "competencia_raw": "04/2009",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 576.07,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2009-05",
+      "competencia_raw": "05/2009",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 628.28,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2009-06",
+      "competencia_raw": "06/2009",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 748.96,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2009-07",
+      "competencia_raw": "07/2009",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 650.84,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2009-08",
+      "competencia_raw": "08/2009",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 692.97,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2009-09",
+      "competencia_raw": "09/2009",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 666.76,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2009-10",
+      "competencia_raw": "10/2009",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 828.69,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2009-11",
+      "competencia_raw": "11/2009",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 936.84,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2009-12",
+      "competencia_raw": "12/2009",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1031.96,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2010-01",
+      "competencia_raw": "01/2010",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 956.52,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2010-02",
+      "competencia_raw": "02/2010",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 945.88,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2010-03",
+      "competencia_raw": "03/2010",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1017.68,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2010-04",
+      "competencia_raw": "04/2010",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 897.53,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2010-05",
+      "competencia_raw": "05/2010",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 935.39,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2010-06",
+      "competencia_raw": "06/2010",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1337.07,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2010-07",
+      "competencia_raw": "07/2010",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1022.72,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2010-08",
+      "competencia_raw": "08/2010",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1012.34,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2010-09",
+      "competencia_raw": "09/2010",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 850.0,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2010-09",
+      "competencia_raw": "09/2010",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 67.83,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2010-10",
+      "competencia_raw": "10/2010",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 911.56,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2010-10",
+      "competencia_raw": "10/2010",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 67.83,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2010-11",
+      "competencia_raw": "11/2010",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 846.06,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2010-12",
+      "competencia_raw": "12/2010",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1026.05,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2011-01",
+      "competencia_raw": "01/2011",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1004.93,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2011-02",
+      "competencia_raw": "02/2011",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1059.36,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2011-03",
+      "competencia_raw": "03/2011",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 922.23,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2011-04",
+      "competencia_raw": "04/2011",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 946.1,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2011-05",
+      "competencia_raw": "05/2011",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 926.24,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2011-06",
+      "competencia_raw": "06/2011",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1251.85,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2011-07",
+      "competencia_raw": "07/2011",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1077.95,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2011-08",
+      "competencia_raw": "08/2011",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 965.72,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2011-09",
+      "competencia_raw": "09/2011",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 847.49,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2011-09",
+      "competencia_raw": "09/2011",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 41.95,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2011-10",
+      "competencia_raw": "10/2011",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1039.62,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2011-10",
+      "competencia_raw": "10/2011",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 41.95,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2011-11",
+      "competencia_raw": "11/2011",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1006.08,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2011-12",
+      "competencia_raw": "12/2011",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1056.61,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2012-01",
+      "competencia_raw": "01/2012",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1268.39,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2012-02",
+      "competencia_raw": "02/2012",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1039.06,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2012-03",
+      "competencia_raw": "03/2012",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 435.97,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2012-12",
+      "competencia_raw": "12/2012",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 645.3,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-01",
+      "competencia_raw": "01/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 971.45,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-02",
+      "competencia_raw": "02/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 973.0,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-03",
+      "competencia_raw": "03/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 973.44,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-04",
+      "competencia_raw": "04/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 975.82,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-05",
+      "competencia_raw": "05/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 96.15,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-04",
+      "competencia_raw": "04/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 495.46,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-05",
+      "competencia_raw": "05/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2736.33,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-06",
+      "competencia_raw": "06/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2974.66,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-07",
+      "competencia_raw": "07/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2974.66,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-08",
+      "competencia_raw": "08/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2941.82,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-09",
+      "competencia_raw": "09/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2935.25,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-10",
+      "competencia_raw": "10/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2974.66,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-11",
+      "competencia_raw": "11/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2935.25,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-11",
+      "competencia_raw": "11/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 396.0,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2013-12",
+      "competencia_raw": "12/2013",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3128.14,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2014-01",
+      "competencia_raw": "01/2014",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2972.43,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2014-02",
+      "competencia_raw": "02/2014",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2985.66,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2014-03",
+      "competencia_raw": "03/2014",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2270.54,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2014-04",
+      "competencia_raw": "04/2014",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2270.54,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2014-05",
+      "competencia_raw": "05/2014",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2985.66,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2014-06",
+      "competencia_raw": "06/2014",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3295.98,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2014-07",
+      "competencia_raw": "07/2014",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2270.54,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2014-08",
+      "competencia_raw": "08/2014",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4896.73,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2014-09",
+      "competencia_raw": "09/2014",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2767.7,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2014-10",
+      "competencia_raw": "10/2014",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2409.21,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2014-11",
+      "competencia_raw": "11/2014",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2409.21,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2014-12",
+      "competencia_raw": "12/2014",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2409.21,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2015-01",
+      "competencia_raw": "01/2015",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2739.04,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2014-02",
+      "competencia_raw": "02/2014",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1100.0,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2015-02",
+      "competencia_raw": "02/2015",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2044.32,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2015-03",
+      "competencia_raw": "03/2015",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2174.16,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2015-04",
+      "competencia_raw": "04/2015",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2231.53,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2015-05",
+      "competencia_raw": "05/2015",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2959.6,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2015-06",
+      "competencia_raw": "06/2015",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3372.78,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2015-07",
+      "competencia_raw": "07/2015",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3257.81,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2015-08",
+      "competencia_raw": "08/2015",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3371.16,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2015-09",
+      "competencia_raw": "09/2015",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3371.49,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2015-10",
+      "competencia_raw": "10/2015",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3095.8,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2015-11",
+      "competencia_raw": "11/2015",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3096.58,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2015-12",
+      "competencia_raw": "12/2015",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3446.81,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2016-01",
+      "competencia_raw": "01/2016",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3282.23,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2016-02",
+      "competencia_raw": "02/2016",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3404.94,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2016-03",
+      "competencia_raw": "03/2016",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3764.11,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2016-04",
+      "competencia_raw": "04/2016",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3345.55,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2016-05",
+      "competencia_raw": "05/2016",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4239.59,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2016-06",
+      "competencia_raw": "06/2016",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3282.91,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2016-07",
+      "competencia_raw": "07/2016",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3657.41,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2016-08",
+      "competencia_raw": "08/2016",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3850.9,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2016-09",
+      "competencia_raw": "09/2016",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3788.57,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2016-10",
+      "competencia_raw": "10/2016",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3663.29,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2016-11",
+      "competencia_raw": "11/2016",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3963.67,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2016-12",
+      "competencia_raw": "12/2016",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3941.83,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2017-01",
+      "competencia_raw": "01/2017",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4069.6,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2017-02",
+      "competencia_raw": "02/2017",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3802.08,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2017-03",
+      "competencia_raw": "03/2017",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3734.92,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2017-04",
+      "competencia_raw": "04/2017",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3801.86,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2017-05",
+      "competencia_raw": "05/2017",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5041.65,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2017-06",
+      "competencia_raw": "06/2017",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 7011.98,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2017-06",
+      "competencia_raw": "06/2017",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 815.76,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2017-07",
+      "competencia_raw": "07/2017",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4500.89,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2017-08",
+      "competencia_raw": "08/2017",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6020.07,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2017-09",
+      "competencia_raw": "09/2017",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3614.68,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2017-10",
+      "competencia_raw": "10/2017",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4801.64,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2017-11",
+      "competencia_raw": "11/2017",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4246.74,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2017-12",
+      "competencia_raw": "12/2017",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6241.61,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2018-01",
+      "competencia_raw": "01/2018",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 8291.6,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": true,
+      "indicadores": []
+    },
+    {
+      "competencia": "2018-02",
+      "competencia_raw": "02/2018",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6201.19,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2018-03",
+      "competencia_raw": "03/2018",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6609.05,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2018-04",
+      "competencia_raw": "04/2018",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4583.72,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2018-05",
+      "competencia_raw": "05/2018",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5605.51,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2018-06",
+      "competencia_raw": "06/2018",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2722.85,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2018-07",
+      "competencia_raw": "07/2018",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2722.85,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2018-08",
+      "competencia_raw": "08/2018",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2850.05,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2018-09",
+      "competencia_raw": "09/2018",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2722.85,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2018-10",
+      "competencia_raw": "10/2018",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2722.85,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2018-11",
+      "competencia_raw": "11/2018",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2722.85,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2018-12",
+      "competencia_raw": "12/2018",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2722.85,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-01",
+      "competencia_raw": "01/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2722.85,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-02",
+      "competencia_raw": "02/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2719.24,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-03",
+      "competencia_raw": "03/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2722.49,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-04",
+      "competencia_raw": "04/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2721.08,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-05",
+      "competencia_raw": "05/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2858.99,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-06",
+      "competencia_raw": "06/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2851.93,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-07",
+      "competencia_raw": "07/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2858.99,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-08",
+      "competencia_raw": "08/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3504.16,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-09",
+      "competencia_raw": "09/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4025.05,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-10",
+      "competencia_raw": "10/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3715.06,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-11",
+      "competencia_raw": "11/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5721.37,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-12",
+      "competencia_raw": "12/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2506.54,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-01",
+      "competencia_raw": "01/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4351.7,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-02",
+      "competencia_raw": "02/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5156.95,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-03",
+      "competencia_raw": "03/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5131.02,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-04",
+      "competencia_raw": "04/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 7792.55,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": true,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-05",
+      "competencia_raw": "05/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6765.46,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": true,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-06",
+      "competencia_raw": "06/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 7583.59,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": true,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-07",
+      "competencia_raw": "07/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5193.41,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-08",
+      "competencia_raw": "08/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5702.49,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-09",
+      "competencia_raw": "09/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4949.34,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-10",
+      "competencia_raw": "10/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4659.67,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-11",
+      "competencia_raw": "11/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5193.18,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-12",
+      "competencia_raw": "12/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5446.82,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-01",
+      "competencia_raw": "01/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6565.48,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": true,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-02",
+      "competencia_raw": "02/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4767.1,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-03",
+      "competencia_raw": "03/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5656.49,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-04",
+      "competencia_raw": "04/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4751.44,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-05",
+      "competencia_raw": "05/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4751.44,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-06",
+      "competencia_raw": "06/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4751.44,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-07",
+      "competencia_raw": "07/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4751.44,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-08",
+      "competencia_raw": "08/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4751.44,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-09",
+      "competencia_raw": "09/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 8825.69,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": true,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-10",
+      "competencia_raw": "10/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3411.78,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-11",
+      "competencia_raw": "11/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4751.44,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-12",
+      "competencia_raw": "12/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4775.27,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-01",
+      "competencia_raw": "01/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4796.24,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-02",
+      "competencia_raw": "02/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4796.24,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-03",
+      "competencia_raw": "03/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4827.69,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-04",
+      "competencia_raw": "04/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4827.69,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-05",
+      "competencia_raw": "05/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4827.69,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-06",
+      "competencia_raw": "06/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4827.69,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-07",
+      "competencia_raw": "07/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4859.46,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-08",
+      "competencia_raw": "08/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5078.19,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-09",
+      "competencia_raw": "09/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6679.86,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-10",
+      "competencia_raw": "10/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4919.12,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-11",
+      "competencia_raw": "11/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5078.19,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-12",
+      "competencia_raw": "12/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5103.71,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-01",
+      "competencia_raw": "01/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5114.19,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-02",
+      "competencia_raw": "02/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5114.19,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-03",
+      "competencia_raw": "03/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5343.85,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-04",
+      "competencia_raw": "04/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5343.85,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-05",
+      "competencia_raw": "05/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5351.05,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-06",
+      "competencia_raw": "06/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5799.61,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-07",
+      "competencia_raw": "07/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5612.35,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-08",
+      "competencia_raw": "08/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 7750.53,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": true,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-09",
+      "competencia_raw": "09/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4557.86,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-10",
+      "competencia_raw": "10/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5973.57,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-11",
+      "competencia_raw": "11/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6257.52,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-12",
+      "competencia_raw": "12/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6290.73,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-01",
+      "competencia_raw": "01/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6294.32,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-02",
+      "competencia_raw": "02/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6294.32,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-03",
+      "competencia_raw": "03/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6313.53,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-04",
+      "competencia_raw": "04/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6313.53,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-05",
+      "competencia_raw": "05/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6590.38,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-06",
+      "competencia_raw": "06/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6152.74,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-07",
+      "competencia_raw": "07/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6636.41,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-08",
+      "competencia_raw": "08/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6636.41,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-09",
+      "competencia_raw": "09/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 10828.82,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": true,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-10",
+      "competencia_raw": "10/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3988.98,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-11",
+      "competencia_raw": "11/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6717.79,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-12",
+      "competencia_raw": "12/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6063.68,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-01",
+      "competencia_raw": "01/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 8776.7,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": true,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-02",
+      "competencia_raw": "02/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6029.37,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-03",
+      "competencia_raw": "03/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 8033.59,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": true,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-04",
+      "competencia_raw": "04/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6497.44,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-05",
+      "competencia_raw": "05/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 7157.55,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-06",
+      "competencia_raw": "06/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 7077.5,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-07",
+      "competencia_raw": "07/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 7492.07,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-08",
+      "competencia_raw": "08/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5654.21,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-09",
+      "competencia_raw": "09/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 8431.48,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": true,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-01",
+      "competencia_raw": "01/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1082.28,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-02",
+      "competencia_raw": "02/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4298.32,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-03",
+      "competencia_raw": "03/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4660.64,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-04",
+      "competencia_raw": "04/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3659.71,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-05",
+      "competencia_raw": "05/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3869.87,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-06",
+      "competencia_raw": "06/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4494.53,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-07",
+      "competencia_raw": "07/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4672.86,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-08",
+      "competencia_raw": "08/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4164.19,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-09",
+      "competencia_raw": "09/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5365.07,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-10",
+      "competencia_raw": "10/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4298.85,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-11",
+      "competencia_raw": "11/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5414.61,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2019-12",
+      "competencia_raw": "12/2019",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5761.25,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 5839.45,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-01",
+      "competencia_raw": "01/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5557.31,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-06",
+      "competencia_raw": "06/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3423.33,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-07",
+      "competencia_raw": "07/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3243.98,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-08",
+      "competencia_raw": "08/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3294.92,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-09",
+      "competencia_raw": "09/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4353.14,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-10",
+      "competencia_raw": "10/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4631.46,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-11",
+      "competencia_raw": "11/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4353.21,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-12",
+      "competencia_raw": "12/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3895.1,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-01",
+      "competencia_raw": "01/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5399.33,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-02",
+      "competencia_raw": "02/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1172.36,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-03",
+      "competencia_raw": "03/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3792.58,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-04",
+      "competencia_raw": "04/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4247.28,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-05",
+      "competencia_raw": "05/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4348.18,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-06",
+      "competencia_raw": "06/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3484.24,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-07",
+      "competencia_raw": "07/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3110.13,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-08",
+      "competencia_raw": "08/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4215.49,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-09",
+      "competencia_raw": "09/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4051.33,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-10",
+      "competencia_raw": "10/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3917.99,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-11",
+      "competencia_raw": "11/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3464.59,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-12",
+      "competencia_raw": "12/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3324.0,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-01",
+      "competencia_raw": "01/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4706.68,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-02",
+      "competencia_raw": "02/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3357.2,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-03",
+      "competencia_raw": "03/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2237.06,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-04",
+      "competencia_raw": "04/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2178.62,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-05",
+      "competencia_raw": "05/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5644.91,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-06",
+      "competencia_raw": "06/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4218.1,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-07",
+      "competencia_raw": "07/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4236.79,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-08",
+      "competencia_raw": "08/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3854.3,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-09",
+      "competencia_raw": "09/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4118.9,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-10",
+      "competencia_raw": "10/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4697.51,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-11",
+      "competencia_raw": "11/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4585.19,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-12",
+      "competencia_raw": "12/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4610.9,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-01",
+      "competencia_raw": "01/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6757.9,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-02",
+      "competencia_raw": "02/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4212.61,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-03",
+      "competencia_raw": "03/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5466.78,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-04",
+      "competencia_raw": "04/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5317.14,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-05",
+      "competencia_raw": "05/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4724.63,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-06",
+      "competencia_raw": "06/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 7127.54,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-07",
+      "competencia_raw": "07/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5555.65,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-08",
+      "competencia_raw": "08/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 8916.27,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": true,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-09",
+      "competencia_raw": "09/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3303.89,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-10",
+      "competencia_raw": "10/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5224.45,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-11",
+      "competencia_raw": "11/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6010.33,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2023-12",
+      "competencia_raw": "12/2023",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5778.29,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7507.49,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-01",
+      "competencia_raw": "01/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 7217.18,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-02",
+      "competencia_raw": "02/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4576.0,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-03",
+      "competencia_raw": "03/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4970.66,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-04",
+      "competencia_raw": "04/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5277.23,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-05",
+      "competencia_raw": "05/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5599.75,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-06",
+      "competencia_raw": "06/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6006.62,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-07",
+      "competencia_raw": "07/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 7447.87,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-08",
+      "competencia_raw": "08/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5966.42,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-09",
+      "competencia_raw": "09/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 11677.76,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": true,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-10",
+      "competencia_raw": "10/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3507.59,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-11",
+      "competencia_raw": "11/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5641.18,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2024-12",
+      "competencia_raw": "12/2024",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6081.63,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-01",
+      "competencia_raw": "01/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 8714.83,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": true,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-02",
+      "competencia_raw": "02/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5341.52,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-03",
+      "competencia_raw": "03/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 6467.96,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-04",
+      "competencia_raw": "04/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5276.7,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-05",
+      "competencia_raw": "05/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5762.86,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-06",
+      "competencia_raw": "06/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4701.06,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-07",
+      "competencia_raw": "07/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5918.96,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-08",
+      "competencia_raw": "08/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4584.14,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2025-09",
+      "competencia_raw": "09/2025",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 7064.97,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7786.02,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-10",
+      "competencia_raw": "10/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4631.46,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-11",
+      "competencia_raw": "11/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4353.21,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-12",
+      "competencia_raw": "12/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3895.1,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2020-13",
+      "competencia_raw": "13/2020",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2130.94,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6101.06,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-01",
+      "competencia_raw": "01/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 5399.33,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-02",
+      "competencia_raw": "02/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 1172.36,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-03",
+      "competencia_raw": "03/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3792.58,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-04",
+      "competencia_raw": "04/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4247.28,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-05",
+      "competencia_raw": "05/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4348.18,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-06",
+      "competencia_raw": "06/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3484.24,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-07",
+      "competencia_raw": "07/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3110.13,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-08",
+      "competencia_raw": "08/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4215.49,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-09",
+      "competencia_raw": "09/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4051.33,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-10",
+      "competencia_raw": "10/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3917.99,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-11",
+      "competencia_raw": "11/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3464.59,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-12",
+      "competencia_raw": "12/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3324.0,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2021-13",
+      "competencia_raw": "13/2021",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3590.42,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 6433.57,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-01",
+      "competencia_raw": "01/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 4706.68,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-02",
+      "competencia_raw": "02/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 3357.2,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-03",
+      "competencia_raw": "03/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 2237.06,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    },
+    {
+      "competencia": "2022-13",
+      "competencia_raw": "13/2022",
+      "fonte_pagadora_cnpj": null,
+      "remuneracao": 680.01,
+      "valor_retido": null,
+      "fpas": null,
+      "categoria": null,
+      "nit": null,
+      "teto_vigente": 7087.22,
+      "acima_teto": false,
+      "indicadores": []
+    }
+  ],
+  "contribuicoes_receita": [
+    {
+      "competencia": "2020-10",
+      "nit_categorias": [
+        {
+          "remuneracao": 4631.46,
+          "valor_retido": 507.33
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 4659.67,
+      "total_remuneracao_ci_11": 511.28,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 9291.13,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2020-11",
+      "nit_categorias": [
+        {
+          "remuneracao": 4353.21,
+          "valor_retido": 468.38
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 5193.18,
+      "total_remuneracao_ci_11": 585.97,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 9546.39,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2020-12",
+      "nit_categorias": [
+        {
+          "remuneracao": 3895.1,
+          "valor_retido": 404.24
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 5446.82,
+      "total_remuneracao_ci_11": 621.48,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 9341.92,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2020-13",
+      "nit_categorias": [
+        {
+          "remuneracao": 2130.94,
+          "valor_retido": 177.34
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 5281.5,
+      "total_remuneracao_ci_11": 598.34,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 7412.44,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-01",
+      "nit_categorias": [
+        {
+          "remuneracao": 5399.33,
+          "valor_retido": 607.19
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 6565.48,
+      "total_remuneracao_ci_11": 751.97,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 11964.81,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-02",
+      "nit_categorias": [
+        {
+          "remuneracao": 1172.36,
+          "valor_retido": 89.01
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 4767.1,
+      "total_remuneracao_ci_11": 518.67,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 5939.46,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-03",
+      "nit_categorias": [
+        {
+          "remuneracao": 3792.58,
+          "valor_retido": 389.89
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 5.65649,
+      "total_remuneracao_ci_11": 643.18,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 9449.07,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-04",
+      "nit_categorias": [
+        {
+          "remuneracao": 4247.28,
+          "valor_retido": 453.55
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 4751.44,
+      "total_remuneracao_ci_11": 516.48,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 8998.72,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-05",
+      "nit_categorias": [
+        {
+          "remuneracao": 4348.18,
+          "valor_retido": 467.67
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 4751.44,
+      "total_remuneracao_ci_11": 516.48,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 9099.62,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-06",
+      "nit_categorias": [
+        {
+          "remuneracao": 3484.24,
+          "valor_retido": 339.07
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 4751.44,
+      "total_remuneracao_ci_11": 516.48,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 8235.68,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-07",
+      "nit_categorias": [
+        {
+          "remuneracao": 3110.13,
+          "valor_retido": 290.6
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 4751.44,
+      "total_remuneracao_ci_11": 524.13,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 7861.57,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-08",
+      "nit_categorias": [
+        {
+          "remuneracao": 4215.49,
+          "valor_retido": 441.44
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 4751.44,
+      "total_remuneracao_ci_11": 516.48,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 8966.93,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-09",
+      "nit_categorias": [
+        {
+          "remuneracao": 4051.33,
+          "valor_retido": 418.46
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 8825.69,
+      "total_remuneracao_ci_11": 751.97,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 12877.02,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-10",
+      "nit_categorias": [
+        {
+          "remuneracao": 3917.99,
+          "valor_retido": 399.79
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 3411.78,
+      "total_remuneracao_ci_11": 328.92,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 7329.77,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-11",
+      "nit_categorias": [
+        {
+          "remuneracao": 3464.59,
+          "valor_retido": 336.32
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 4751.44,
+      "total_remuneracao_ci_11": 516.48,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 8216.03,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-12",
+      "nit_categorias": [
+        {
+          "remuneracao": 3324.0,
+          "valor_retido": 31663.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 4775.27,
+      "total_remuneracao_ci_11": 519.81,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 8099.27,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-13",
+      "nit_categorias": [
+        {
+          "remuneracao": 3590.42,
+          "valor_retido": 329.09
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 5061.94,
+      "total_remuneracao_ci_11": 559.95,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 8652.36,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-01",
+      "nit_categorias": [
+        {
+          "remuneracao": 4706.68,
+          "valor_retido": 495.11
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 4796.24,
+      "total_remuneracao_ci_11": 507.64,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 9502.92,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-02",
+      "nit_categorias": [
+        {
+          "remuneracao": 3357.2,
+          "valor_retido": 311.86
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 4796.24,
+      "total_remuneracao_ci_11": 507.64,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 8153.44,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-03",
+      "nit_categorias": [
+        {
+          "remuneracao": 2237.06,
+          "valor_retido": 183.16
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 4827.69,
+      "total_remuneracao_ci_11": 512.05,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 7064.75,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-04",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 2178.62,
+          "valor_retido": 305.01
+        }
+      ],
+      "total_remuneracao_empregado": 4827.69,
+      "total_remuneracao_ci_11": 512.05,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 7006.31,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-05",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 5644.91,
+          "valor_retido": 512.05
+        }
+      ],
+      "total_remuneracao_empregado": 4827.69,
+      "total_remuneracao_ci_11": 316.34,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 10472.6,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-06",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 4218.1,
+          "valor_retido": 316.34
+        }
+      ],
+      "total_remuneracao_empregado": 4827.69,
+      "total_remuneracao_ci_11": 512.05,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 9045.79,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-07",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 4236.79,
+          "valor_retido": 311.89
+        }
+      ],
+      "total_remuneracao_empregado": 4859.46,
+      "total_remuneracao_ci_11": 516.5,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 9096.25,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-08",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 3854.3,
+          "valor_retido": 281.27
+        }
+      ],
+      "total_remuneracao_empregado": 5078.19,
+      "total_remuneracao_ci_11": 547.12,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 8932.49,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-09",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 4118.9,
+          "valor_retido": 57.03
+        }
+      ],
+      "total_remuneracao_empregado": 6679.86,
+      "total_remuneracao_ci_11": 771.36,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 10798.76,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-10",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 4919.12,
+          "valor_retido": 524.85
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 4697.51,
+      "total_contribuicoes": 303.54,
+      "salario_contribuicao_maximo": 4919.12,
+      "contribuicao_maxima": 4697.51,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-11",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 5078.19,
+          "valor_retido": 547.12
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 4585.19,
+      "total_contribuicoes": 281.27,
+      "salario_contribuicao_maximo": 5078.19,
+      "contribuicao_maxima": 4585.19,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-12",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 5103.71,
+          "valor_retido": 550.69
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 4610.9,
+      "total_contribuicoes": 277.7,
+      "salario_contribuicao_maximo": 5103.71,
+      "contribuicao_maxima": 4610.9,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-13",
+      "nit_categorias": [
+        {
+          "remuneracao": 680.01,
+          "valor_retido": 50.99
+        },
+        {
+          "remuneracao": 5042.24,
+          "valor_retido": 542.09
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 3193.29,
+      "total_contribuicoes": 286.3,
+      "salario_contribuicao_maximo": 5722.25,
+      "contribuicao_maxima": 3193.29,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-01",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 5114.19,
+          "valor_retido": 542.17
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 6757.9,
+      "total_contribuicoes": 335.06,
+      "salario_contribuicao_maximo": 5114.19,
+      "contribuicao_maxima": 6757.9,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-02",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 5114.19,
+          "valor_retido": 542.17
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 4212.61,
+      "total_contribuicoes": 335.06,
+      "salario_contribuicao_maximo": 5114.19,
+      "contribuicao_maxima": 4212.61,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-03",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 5343.85,
+          "valor_retido": 574.32
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5.46678,
+      "total_contribuicoes": 302.91,
+      "salario_contribuicao_maximo": 5343.85,
+      "contribuicao_maxima": 5.46678,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-04",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 5343.85,
+          "valor_retido": 574.32
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5317.14,
+      "total_contribuicoes": 302.91,
+      "salario_contribuicao_maximo": 5343.85,
+      "contribuicao_maxima": 5317.14,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-05",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 5351.05,
+          "valor_retido": 575.06
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 4724.63,
+      "total_contribuicoes": 301.9,
+      "salario_contribuicao_maximo": 5351.05,
+      "contribuicao_maxima": 4724.63,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-06",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 5799.61,
+          "valor_retido": 637.86
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 7127.54,
+      "total_contribuicoes": 239.1,
+      "salario_contribuicao_maximo": 5799.61,
+      "contribuicao_maxima": 7127.54,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-07",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 5612.35,
+          "valor_retido": 611.64
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5555.65,
+      "total_contribuicoes": 265.32,
+      "salario_contribuicao_maximo": 5612.35,
+      "contribuicao_maxima": 5555.65,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-08",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7750.53,
+          "valor_retido": 876.96
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 8916.27,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 7750.53,
+      "contribuicao_maxima": 8916.27,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-09",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 4557.86,
+          "valor_retido": 464.02
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 3303.89,
+      "total_contribuicoes": 412.94,
+      "salario_contribuicao_maximo": 4557.86,
+      "contribuicao_maxima": 3303.89,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-10",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 5973.57,
+          "valor_retido": 662.2
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5224.45,
+      "total_contribuicoes": 214.75,
+      "salario_contribuicao_maximo": 5973.57,
+      "contribuicao_maxima": 5224.45,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-11",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6257.52,
+          "valor_retido": 701.96
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 6010.33,
+      "total_contribuicoes": 174.99,
+      "salario_contribuicao_maximo": 6257.52,
+      "contribuicao_maxima": 6010.33,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-12",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6290.73,
+          "valor_retido": 706.61
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5778.29,
+      "total_contribuicoes": 170.34,
+      "salario_contribuicao_maximo": 6290.73,
+      "contribuicao_maxima": 5778.29,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-13",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6164.97,
+          "valor_retido": 689.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5481.09,
+      "total_contribuicoes": 187.95,
+      "salario_contribuicao_maximo": 6164.97,
+      "contribuicao_maxima": 5481.09,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-01",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6294.32,
+          "valor_retido": 700.02
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 7217.18,
+      "total_contribuicoes": 208.83,
+      "salario_contribuicao_maximo": 6294.32,
+      "contribuicao_maxima": 7217.18,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-02",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6294.32,
+          "valor_retido": 700.02
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 4576.0,
+      "total_contribuicoes": 20883.0,
+      "salario_contribuicao_maximo": 6294.32,
+      "contribuicao_maxima": 4576.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-03",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6313.53,
+          "valor_retido": 702.71
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 4970.66,
+      "total_contribuicoes": 206.14,
+      "salario_contribuicao_maximo": 6313.53,
+      "contribuicao_maxima": 4970.66,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-04",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6313.53,
+          "valor_retido": 702.71
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5277.23,
+      "total_contribuicoes": 206.14,
+      "salario_contribuicao_maximo": 6313.53,
+      "contribuicao_maxima": 5277.23,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-05",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6590.38,
+          "valor_retido": 741.46
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5599.75,
+      "total_contribuicoes": 167.39,
+      "salario_contribuicao_maximo": 6590.38,
+      "contribuicao_maxima": 5599.75,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-06",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6152.74,
+          "valor_retido": 680.19
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 6006.62,
+      "total_contribuicoes": 228.66,
+      "salario_contribuicao_maximo": 6152.74,
+      "contribuicao_maxima": 6006.62,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-07",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6636.41,
+          "valor_retido": 747.91
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 7447.87,
+      "total_contribuicoes": 160.94,
+      "salario_contribuicao_maximo": 6636.41,
+      "contribuicao_maxima": 7447.87,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-08",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6636.41,
+          "valor_retido": 747.91
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5966.42,
+      "total_contribuicoes": 160.94,
+      "salario_contribuicao_maximo": 6636.41,
+      "contribuicao_maxima": 5966.42,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-09",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 10828.82,
+          "valor_retido": 908.85
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 11677.76,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 10828.82,
+      "contribuicao_maxima": 11677.76,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-10",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 3988.98,
+          "valor_retido": 377.49
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 3507.59,
+      "total_contribuicoes": 490.84,
+      "salario_contribuicao_maximo": 3988.98,
+      "contribuicao_maxima": 3507.59,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-11",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6717.79,
+          "valor_retido": 759.3
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5641.18,
+      "total_contribuicoes": 149.55,
+      "salario_contribuicao_maximo": 6717.79,
+      "contribuicao_maxima": 5641.18,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-12",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6063.68,
+          "valor_retido": 667.73
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 6081.63,
+      "total_contribuicoes": 241.12,
+      "salario_contribuicao_maximo": 6063.68,
+      "contribuicao_maxima": 6081.63,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-13",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6426.01,
+          "valor_retido": 718.45
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5859.39,
+      "total_contribuicoes": 190.4,
+      "salario_contribuicao_maximo": 6426.01,
+      "contribuicao_maxima": 5859.39,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-01",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 8776.7,
+          "valor_retido": 951.62
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 8714.83,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 8776.7,
+      "contribuicao_maxima": 8714.83,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-02",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6029.37,
+          "valor_retido": 653.69
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5341.52,
+      "total_contribuicoes": 297.93,
+      "salario_contribuicao_maximo": 6029.37,
+      "contribuicao_maxima": 5341.52,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-03",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 8033.59,
+          "valor_retido": 934.28
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 6467.96,
+      "total_contribuicoes": 17.34,
+      "salario_contribuicao_maximo": 8033.59,
+      "contribuicao_maxima": 6467.96,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-04",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6497.44,
+          "valor_retido": 719.22
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5276.7,
+      "total_contribuicoes": 232.4,
+      "salario_contribuicao_maximo": 6497.44,
+      "contribuicao_maxima": 5276.7,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-05",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7157.55,
+          "valor_retido": 811.64
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5762.86,
+      "total_contribuicoes": 139.98,
+      "salario_contribuicao_maximo": 7157.55,
+      "contribuicao_maxima": 5762.86,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-06",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7077.5,
+          "valor_retido": 800.43
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 4701.06,
+      "total_contribuicoes": 151.19,
+      "salario_contribuicao_maximo": 7077.5,
+      "contribuicao_maxima": 4701.06,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-07",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7492.07,
+          "valor_retido": 858.47
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 5918.96,
+      "total_contribuicoes": 93.15,
+      "salario_contribuicao_maximo": 7492.07,
+      "contribuicao_maxima": 5918.96,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-08",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 5654.21,
+          "valor_retido": 601.17
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 4584.14,
+      "total_contribuicoes": 350.45,
+      "salario_contribuicao_maximo": 5654.21,
+      "contribuicao_maxima": 4584.14,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-09",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 8431.48,
+          "valor_retido": 951.62
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 7064.97,
+      "total_contribuicoes": 38.08,
+      "salario_contribuicao_maximo": 8431.48,
+      "contribuicao_maxima": 7064.97,
+      "diferenca_restituir": 0.0
+    }
+  ],
+  "total_restituir_receita": 0.0,
+  "total_restituir_estimado_baseline": null,
+  "reason_codes": [
+    "CONTRIB_ACIMA_TETO",
+    "CI",
+    "EMPREGADO",
+    "LIMITE_MAXIMO",
+    "SALARIO_CONTRIBUICAO"
+  ],
+  "parse_quality": 0.8,
+  "warnings": [],
+  "raw_refs": {
+    "cnis": "input\\CRISTIAN_DIEGO_SILV_A_DE_MELO\\CRISTIAN_DIEGO_SILV_A_DE_MELO_cnis.json",
+    "receita": "input\\CRISTIAN_DIEGO_SILV_A_DE_MELO\\CRISTIAN_DIEGO_SILV_A_DE_MELO_receita.json",
+    "explicacoes": "input\\CRISTIAN_DIEGO_SILV_A_DE_MELO\\CRISTIAN_DIEGO_SILV_A_DE_MELO_explicacoes.txt"
+  },
+  "extracted_at": "2026-01-21T23:20:29.007643",
+  "features": {}
+}

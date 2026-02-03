@@ -1,0 +1,248 @@
+{
+  "schema_version": "v1",
+  "case_id": "FLA_VIA_HELIANE_ALVES_ALENCAR",
+  "pessoa": {
+    "nome": "FLA VIA HELIANE ALVES ALENCAR",
+    "cpf": "38140880850",
+    "nit": "1.307.075.911-3-",
+    "data_nascimento": "07/12/1990",
+    "nome_mae": null,
+    "nits_adicionais": []
+  },
+  "periodo_analise": {
+    "inicio": "2021-06",
+    "fim": "2021-12"
+  },
+  "fontes_pagadoras": [
+    {
+      "nome": "FPAS \nASSOCIACAO SAUDE DA FAMILIA",
+      "cnpj_cpf": "68311216000373",
+      "fpas": null,
+      "categoria": 1,
+      "tipo_filiado": "desconhecido",
+      "nit": "1.307.075.911-3"
+    },
+    {
+      "nome": "SOCIEDADE BENEF ISRAELITABRAS \nHOSPITAL ALBERT EINSTEIN",
+      "cnpj_cpf": "60765823000130",
+      "fpas": null,
+      "categoria": 1,
+      "tipo_filiado": "desconhecido",
+      "nit": "1.307.075.911-3"
+    }
+  ],
+  "contribuicoes_cnis": [],
+  "contribuicoes_receita": [
+    {
+      "competencia": "2021-06",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 4341.41,
+          "valor_retido": 459.07
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 4341.35,
+      "total_remuneracao_ci_11": 459.06,
+      "total_remuneracao_ci_20": 8682.76,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 0.0,
+      "contribuicao_maxima": 918.13,
+      "diferenca_restituir": 6433.57
+    },
+    {
+      "competencia": "2021-07",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 3990.64,
+          "valor_retido": 409.96
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 4681.39,
+      "total_remuneracao_ci_11": 292.88,
+      "total_remuneracao_ci_20": 8672.03,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 0.0,
+      "contribuicao_maxima": 702.84,
+      "diferenca_restituir": 6433.57
+    },
+    {
+      "competencia": "2021-08",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 4264.95,
+          "valor_retido": 448.37
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 5003.26,
+      "total_remuneracao_ci_11": 551.73,
+      "total_remuneracao_ci_20": 9268.21,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 0.0,
+      "contribuicao_maxima": 1000.1,
+      "diferenca_restituir": 6433.57
+    },
+    {
+      "competencia": "2021-09",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 4750.02,
+          "valor_retido": 516.28
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 5092.04,
+      "total_remuneracao_ci_11": 564.16,
+      "total_remuneracao_ci_20": 9842.06,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 0.0,
+      "contribuicao_maxima": 1080.44,
+      "diferenca_restituir": 6433.57
+    },
+    {
+      "competencia": "2021-10",
+      "nit_categorias": [
+        {
+          "remuneracao": 4065.86,
+          "valor_retido": 420.51
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 4427.71,
+          "valor_retido": 471.15
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 8493.57,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 0.0,
+      "contribuicao_maxima": 891.66,
+      "diferenca_restituir": 6433.57
+    },
+    {
+      "competencia": "2021-11",
+      "nit_categorias": [
+        {
+          "remuneracao": 4665.71,
+          "valor_retido": 504.48
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 5362.65,
+          "valor_retido": 602.05
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 10028.36,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 0.0,
+      "contribuicao_maxima": 1106.53,
+      "diferenca_restituir": 6433.57
+    },
+    {
+      "competencia": "2021-12",
+      "nit_categorias": [
+        {
+          "remuneracao": 3938.62,
+          "valor_retido": 402.69
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 4091.84,
+          "valor_retido": 424.13
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 8030.46,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 0.0,
+      "contribuicao_maxima": 826.82,
+      "diferenca_restituir": 6433.57
+    },
+    {
+      "competencia": "2021-13",
+      "nit_categorias": [
+        {
+          "remuneracao": 7.29,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 0.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 7.29,
+      "total_contribuicoes": 0.0,
+      "salario_contribuicao_maximo": 0.0,
+      "contribuicao_maxima": 0.0,
+      "diferenca_restituir": 6433.57
+    }
+  ],
+  "total_restituir_receita": 0.0,
+  "total_restituir_estimado_baseline": null,
+  "reason_codes": [
+    "CONTRIB_ACIMA_TETO",
+    "CI",
+    "EMPREGADO",
+    "LIMITE_MAXIMO",
+    "SALARIO_CONTRIBUICAO"
+  ],
+  "parse_quality": 0.55,
+  "warnings": [
+    "Arquivo CNIS não encontrado"
+  ],
+  "raw_refs": {
+    "receita": "input\\FLA_VIA_HELIANE_ALVES_ALENCAR\\FLA_VIA_HELIANE_ALVES_ALENCAR_receita.json",
+    "explicacoes": "input\\FLA_VIA_HELIANE_ALVES_ALENCAR\\FLA_VIA_HELIANE_ALVES_ALENCAR_explicacoes.txt"
+  },
+  "extracted_at": "2026-01-21T23:20:29.284819",
+  "features": {}
+}

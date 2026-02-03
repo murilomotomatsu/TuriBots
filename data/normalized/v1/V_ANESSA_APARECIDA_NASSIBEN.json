@@ -1,0 +1,1280 @@
+{
+  "schema_version": "v1",
+  "case_id": "V_ANESSA_APARECIDA_NASSIBEN",
+  "pessoa": {
+    "nome": "V ANESSA APARECIDA NASSIBEN",
+    "cpf": "27969609864",
+    "nit": "1.165.008.712-2",
+    "data_nascimento": "03/02/1980",
+    "nome_mae": null,
+    "nits_adicionais": []
+  },
+  "periodo_analise": {
+    "inicio": "2020-10",
+    "fim": "2025-06"
+  },
+  "fontes_pagadoras": [
+    {
+      "nome": "FPAS \nCASA DE SAUDE SANTA MARCELINA",
+      "cnpj_cpf": "60742616001212",
+      "fpas": null,
+      "categoria": 101,
+      "tipo_filiado": "desconhecido",
+      "nit": "1.165.008.712-2"
+    },
+    {
+      "nome": "SERVICO SOCIAL DA CONSTRUCAO \nCIVIL DO ESTADO DE SAO PAULO - \nSECONCI-SP",
+      "cnpj_cpf": "61687356001969",
+      "fpas": null,
+      "categoria": 1,
+      "tipo_filiado": "desconhecido",
+      "nit": "1.271.438.081-8"
+    }
+  ],
+  "contribuicoes_cnis": [],
+  "contribuicoes_receita": [
+    {
+      "competencia": "2020-10",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6853.63,
+          "valor_retido": 713.08
+        }
+      ],
+      "total_remuneracao_empregado": 6853.63,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 713.08,
+      "salario_contribuicao_maximo": 6101.06,
+      "contribuicao_maxima": 713.1,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2020-11",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6480.6,
+          "valor_retido": 713.08
+        }
+      ],
+      "total_remuneracao_empregado": 6480.6,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 713.08,
+      "salario_contribuicao_maximo": 6101.06,
+      "contribuicao_maxima": 713.1,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2020-12",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6760.51,
+          "valor_retido": 713.08
+        }
+      ],
+      "total_remuneracao_empregado": 6760.51,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 713.08,
+      "salario_contribuicao_maximo": 6101.06,
+      "contribuicao_maxima": 713.1,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2020-13",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 4995.13,
+          "valor_retido": 558.25
+        }
+      ],
+      "total_remuneracao_empregado": 4995.13,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 558.25,
+      "salario_contribuicao_maximo": 6101.06,
+      "contribuicao_maxima": 713.1,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-01",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6582.46,
+          "valor_retido": 751.97
+        }
+      ],
+      "total_remuneracao_empregado": 6582.46,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 751.97,
+      "salario_contribuicao_maximo": 6433.57,
+      "contribuicao_maxima": 751.99,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-02",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6582.46,
+          "valor_retido": 751.97
+        }
+      ],
+      "total_remuneracao_empregado": 6582.46,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 751.97,
+      "salario_contribuicao_maximo": 6433.57,
+      "contribuicao_maxima": 751.99,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-03",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6582.46,
+          "valor_retido": 751.97
+        }
+      ],
+      "total_remuneracao_empregado": 6582.46,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 751.97,
+      "salario_contribuicao_maximo": 6433.57,
+      "contribuicao_maxima": 751.99,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-04",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6582.46,
+          "valor_retido": 751.97
+        }
+      ],
+      "total_remuneracao_empregado": 6582.46,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 751.97,
+      "salario_contribuicao_maximo": 6433.57,
+      "contribuicao_maxima": 751.99,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-05",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6582.46,
+          "valor_retido": 751.97
+        }
+      ],
+      "total_remuneracao_empregado": 6582.46,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 751.97,
+      "salario_contribuicao_maximo": 6433.57,
+      "contribuicao_maxima": 751.99,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-06",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 8.32508,
+          "valor_retido": 751.97
+        }
+      ],
+      "total_remuneracao_empregado": 8325.08,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 75197.0,
+      "salario_contribuicao_maximo": 6433.57,
+      "contribuicao_maxima": 751.99,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-07",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7152.82,
+          "valor_retido": 751.97
+        }
+      ],
+      "total_remuneracao_empregado": 7152.82,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 751.97,
+      "salario_contribuicao_maximo": 6433.57,
+      "contribuicao_maxima": 751.99,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-08",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6908.94,
+          "valor_retido": 751.97
+        }
+      ],
+      "total_remuneracao_empregado": 6908.94,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 751.97,
+      "salario_contribuicao_maximo": 6433.57,
+      "contribuicao_maxima": 751.99,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-09",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 5924.21,
+          "valor_retido": 680.66
+        }
+      ],
+      "total_remuneracao_empregado": 5924.21,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 680.66,
+      "salario_contribuicao_maximo": 6433.57,
+      "contribuicao_maxima": 751.99,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-10",
+      "nit_categorias": [
+        {
+          "remuneracao": 4497.35,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 6582.46,
+          "valor_retido": 751.97
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 11079.81,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 751.97,
+      "salario_contribuicao_maximo": 6433.57,
+      "contribuicao_maxima": 751.99,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2021-11",
+      "nit_categorias": [
+        {
+          "remuneracao": 5569.37,
+          "valor_retido": 630.99
+        },
+        {
+          "remuneracao": 6582.46,
+          "valor_retido": 751.97
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 12151.83,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 1382.96,
+      "salario_contribuicao_maximo": 6433.57,
+      "contribuicao_maxima": 751.99,
+      "diferenca_restituir": 630.97
+    },
+    {
+      "competencia": "2021-12",
+      "nit_categorias": [
+        {
+          "remuneracao": 6126.77,
+          "valor_retido": 709.02
+        },
+        {
+          "remuneracao": 7003.92,
+          "valor_retido": 751.97
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 13130.69,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 1460.99,
+      "salario_contribuicao_maximo": 6433.57,
+      "contribuicao_maxima": 751.99,
+      "diferenca_restituir": 709.0
+    },
+    {
+      "competencia": "2021-13",
+      "nit_categorias": [
+        {
+          "remuneracao": 1531.69,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7274.16,
+          "valor_retido": 751.97
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 8805.85,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 751.97,
+      "salario_contribuicao_maximo": 6433.57,
+      "contribuicao_maxima": 751.99,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-01",
+      "nit_categorias": [
+        {
+          "remuneracao": 6475.9,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 8189.29,
+          "valor_retido": 828.38
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 14665.19,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 828.38,
+      "salario_contribuicao_maximo": 7087.22,
+      "contribuicao_maxima": 773.32,
+      "diferenca_restituir": 55.06
+    },
+    {
+      "competencia": "2022-02",
+      "nit_categorias": [
+        {
+          "remuneracao": 6562.61,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7267.83,
+          "valor_retido": 828.38
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 13830.44,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 828.38,
+      "salario_contribuicao_maximo": 7087.22,
+      "contribuicao_maxima": 773.32,
+      "diferenca_restituir": 55.06
+    },
+    {
+      "competencia": "2022-03",
+      "nit_categorias": [
+        {
+          "remuneracao": 6552.77,
+          "valor_retido": 753.56
+        },
+        {
+          "remuneracao": 7267.84,
+          "valor_retido": 828.38
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 13820.61,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 1581.94,
+      "salario_contribuicao_maximo": 7087.22,
+      "contribuicao_maxima": 773.32,
+      "diferenca_restituir": 808.62
+    },
+    {
+      "competencia": "2022-04",
+      "nit_categorias": [
+        {
+          "remuneracao": 6546.93,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7267.83,
+          "valor_retido": 828.38
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 13814.76,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 828.38,
+      "salario_contribuicao_maximo": 7087.22,
+      "contribuicao_maxima": 773.32,
+      "diferenca_restituir": 55.06
+    },
+    {
+      "competencia": "2022-05",
+      "nit_categorias": [
+        {
+          "remuneracao": 6562.61,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7267.83,
+          "valor_retido": 828.38
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 13830.44,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 828.38,
+      "salario_contribuicao_maximo": 7087.22,
+      "contribuicao_maxima": 773.32,
+      "diferenca_restituir": 55.06
+    },
+    {
+      "competencia": "2022-06",
+      "nit_categorias": [
+        {
+          "remuneracao": 6562.61,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7267.83,
+          "valor_retido": 828.38
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 13830.44,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 828.38,
+      "salario_contribuicao_maximo": 7087.22,
+      "contribuicao_maxima": 773.32,
+      "diferenca_restituir": 55.06
+    },
+    {
+      "competencia": "2022-07",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 2118.98,
+          "valor_retido": 172.52
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 2118.98,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 172.52,
+      "salario_contribuicao_maximo": 7087.22,
+      "contribuicao_maxima": 773.32,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2022-10",
+      "nit_categorias": [
+        {
+          "remuneracao": 5504.12,
+          "valor_retido": 178.21
+        },
+        {
+          "remuneracao": 5914.26,
+          "valor_retido": 664.17
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 11418.38,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 842.38,
+      "salario_contribuicao_maximo": 7087.22,
+      "contribuicao_maxima": 773.32,
+      "diferenca_restituir": 69.06
+    },
+    {
+      "competencia": "2022-11",
+      "nit_categorias": [
+        {
+          "remuneracao": 6473.65,
+          "valor_retido": 742.48
+        },
+        {
+          "remuneracao": 7025.57,
+          "valor_retido": 819.75
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 13499.22,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 1562.23,
+      "salario_contribuicao_maximo": 7087.22,
+      "contribuicao_maxima": 773.32,
+      "diferenca_restituir": 788.91
+    },
+    {
+      "competencia": "2022-12",
+      "nit_categorias": [
+        {
+          "remuneracao": 6993.61,
+          "valor_retido": 815.28
+        },
+        {
+          "remuneracao": 8384.32,
+          "valor_retido": 828.38
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 15377.93,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 1643.66,
+      "salario_contribuicao_maximo": 7087.22,
+      "contribuicao_maxima": 773.32,
+      "diferenca_restituir": 870.34
+    },
+    {
+      "competencia": "2022-13",
+      "nit_categorias": [
+        {
+          "remuneracao": 5343.48,
+          "valor_retido": 584.26
+        },
+        {
+          "remuneracao": 5916.14,
+          "valor_retido": 664.43
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 11259.62,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 1248.69,
+      "salario_contribuicao_maximo": 7087.22,
+      "contribuicao_maxima": 773.32,
+      "diferenca_restituir": 475.37
+    },
+    {
+      "competencia": "2023-01",
+      "nit_categorias": [
+        {
+          "remuneracao": 8014.01,
+          "valor_retido": 877.22
+        },
+        {
+          "remuneracao": 10229.99,
+          "valor_retido": 877.22
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 18244.0,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 1754.44,
+      "salario_contribuicao_maximo": 7507.49,
+      "contribuicao_maxima": 877.24,
+      "diferenca_restituir": 87720.0
+    },
+    {
+      "competencia": "2023-02",
+      "nit_categorias": [
+        {
+          "remuneracao": 7933.29,
+          "valor_retido": 26.45
+        },
+        {
+          "remuneracao": 7995.4,
+          "valor_retido": 877.22
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 15928.69,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 903.67,
+      "salario_contribuicao_maximo": 7507.49,
+      "contribuicao_maxima": 877.24,
+      "diferenca_restituir": 2643.0
+    },
+    {
+      "competencia": "2023-03",
+      "nit_categorias": [
+        {
+          "remuneracao": 7138.69,
+          "valor_retido": 825.59
+        },
+        {
+          "remuneracao": 7803.84,
+          "valor_retido": 877.22
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 14942.53,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 1702.81,
+      "salario_contribuicao_maximo": 7507.49,
+      "contribuicao_maxima": 877.24,
+      "diferenca_restituir": 825.57
+    },
+    {
+      "competencia": "2023-04",
+      "nit_categorias": [
+        {
+          "remuneracao": 7138.69,
+          "valor_retido": 825.59
+        },
+        {
+          "remuneracao": 7642.64,
+          "valor_retido": 877.22
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 14781.33,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 1702.81,
+      "salario_contribuicao_maximo": 7507.49,
+      "contribuicao_maxima": 877.24,
+      "diferenca_restituir": 825.57
+    },
+    {
+      "competencia": "2023-05",
+      "nit_categorias": [
+        {
+          "remuneracao": 6410.2,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7909.78,
+          "valor_retido": 876.95
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 14319.98,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 876.95,
+      "salario_contribuicao_maximo": 7507.49,
+      "contribuicao_maxima": 877.24,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-06",
+      "nit_categorias": [
+        {
+          "remuneracao": 7142.29,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7909.78,
+          "valor_retido": 876.95
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 15052.07,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 876.95,
+      "salario_contribuicao_maximo": 7507.49,
+      "contribuicao_maxima": 877.24,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-07",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7862.76,
+          "valor_retido": 876.95
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 15005.05,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 876.95,
+      "salario_contribuicao_maximo": 7507.49,
+      "contribuicao_maxima": 877.24,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-08",
+      "nit_categorias": [
+        {
+          "remuneracao": 7142.29,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 10722.14,
+          "valor_retido": 876.95
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 17864.43,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 876.95,
+      "salario_contribuicao_maximo": 7507.49,
+      "contribuicao_maxima": 877.24,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-09",
+      "nit_categorias": [
+        {
+          "remuneracao": 4943.65,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7997.67,
+          "valor_retido": 876.95
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 12941.32,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 876.95,
+      "salario_contribuicao_maximo": 7507.49,
+      "contribuicao_maxima": 877.24,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-10",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 1845.62,
+          "valor_retido": 146.3
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 5301.56,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 146.3,
+      "salario_contribuicao_maximo": 7507.49,
+      "contribuicao_maxima": 877.24,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-11",
+      "nit_categorias": [
+        {
+          "remuneracao": 6649.96,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 7909.78,
+          "valor_retido": 876.95
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 14559.74,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 876.95,
+      "salario_contribuicao_maximo": 7507.49,
+      "contribuicao_maxima": 87724.0,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-12",
+      "nit_categorias": [
+        {
+          "remuneracao": 6076.1,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 8416.0,
+          "valor_retido": 876.95
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 14492.1,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 876.95,
+      "salario_contribuicao_maximo": 7507.49,
+      "contribuicao_maxima": 877.24,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2023-13",
+      "nit_categorias": [
+        {
+          "remuneracao": 7421.55,
+          "valor_retido": 864.92
+        },
+        {
+          "remuneracao": 7535.18,
+          "valor_retido": 876.95
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 14956.73,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 1741.87,
+      "salario_contribuicao_maximo": 7507.49,
+      "contribuicao_maxima": 877.24,
+      "diferenca_restituir": 864.63
+    },
+    {
+      "competencia": "2024-10",
+      "nit_categorias": [
+        {
+          "remuneracao": 7548.12,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 8238.6,
+          "valor_retido": 908.85
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 15786.72,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 908.85,
+      "salario_contribuicao_maximo": 7786.02,
+      "contribuicao_maxima": 908.86,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-11",
+      "nit_categorias": [
+        {
+          "remuneracao": 9010.62,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 8238.6,
+          "valor_retido": 908.85
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 17249.22,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 908.85,
+      "salario_contribuicao_maximo": 7786.02,
+      "contribuicao_maxima": 908.86,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2024-12",
+      "nit_categorias": [
+        {
+          "remuneracao": 3.87732,
+          "valor_retido": 364.09
+        },
+        {
+          "remuneracao": 8238.6,
+          "valor_retido": 908.85
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 12115.92,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 1272.94,
+      "salario_contribuicao_maximo": 7786.02,
+      "contribuicao_maxima": 908.86,
+      "diferenca_restituir": 364.08
+    },
+    {
+      "competencia": "2024-13",
+      "nit_categorias": [
+        {
+          "remuneracao": 1240.0,
+          "valor_retido": 93.0
+        },
+        {
+          "remuneracao": 2059.65,
+          "valor_retido": 164.18
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 3299.65,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 257.18,
+      "salario_contribuicao_maximo": 7786.02,
+      "contribuicao_maxima": 908.86,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-01",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 8259.8,
+          "valor_retido": 951.62
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 8259.8,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 951.62,
+      "salario_contribuicao_maximo": 8157.41,
+      "contribuicao_maxima": 951.63,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-02",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 10685.32,
+          "valor_retido": 951.62
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 10685.32,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 951.62,
+      "salario_contribuicao_maximo": 8157.41,
+      "contribuicao_maxima": 951.63,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-03",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 9325.08,
+          "valor_retido": 951.62
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 9325.08,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 951.62,
+      "salario_contribuicao_maximo": 8157.41,
+      "contribuicao_maxima": 951.63,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-04",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 8997.33,
+          "valor_retido": 951.62
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 8997.33,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 951.62,
+      "salario_contribuicao_maximo": 8157.41,
+      "contribuicao_maxima": 951.63,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-05",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 8456.11,
+          "valor_retido": 951.62
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 8456.11,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 951.62,
+      "salario_contribuicao_maximo": 8157.41,
+      "contribuicao_maxima": 951.63,
+      "diferenca_restituir": 0.0
+    },
+    {
+      "competencia": "2025-06",
+      "nit_categorias": [
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        },
+        {
+          "remuneracao": 8554.97,
+          "valor_retido": 951.62
+        },
+        {
+          "remuneracao": 0.0,
+          "valor_retido": 0.0
+        }
+      ],
+      "total_remuneracao_empregado": 8554.97,
+      "total_remuneracao_ci_11": 0.0,
+      "total_remuneracao_ci_20": 0.0,
+      "total_contribuicoes": 951.62,
+      "salario_contribuicao_maximo": 8157.41,
+      "contribuicao_maxima": 951.63,
+      "diferenca_restituir": 0.0
+    }
+  ],
+  "total_restituir_receita": 0.0,
+  "total_restituir_estimado_baseline": null,
+  "reason_codes": [
+    "CONTRIB_ACIMA_TETO",
+    "CI",
+    "EMPREGADO",
+    "LIMITE_MAXIMO",
+    "SALARIO_CONTRIBUICAO"
+  ],
+  "parse_quality": 0.55,
+  "warnings": [
+    "Arquivo CNIS não encontrado"
+  ],
+  "raw_refs": {
+    "receita": "input\\V_ANESSA_APARECIDA_NASSIBEN\\V_ANESSA_APARECIDA_NASSIBEN_receita.json",
+    "explicacoes": "input\\V_ANESSA_APARECIDA_NASSIBEN\\V_ANESSA_APARECIDA_NASSIBEN_explicacoes.txt"
+  },
+  "extracted_at": "2026-01-21T23:20:30.774440",
+  "features": {}
+}
