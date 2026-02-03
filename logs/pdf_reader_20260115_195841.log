@@ -1,0 +1,156 @@
+[2026-01-15 19:58:41] [INFO] 📁 Log salvo em: C:\Users\murilinxD\OneDrive\Desktop\Turibot\logs\pdf_reader_20260115_195841.log
+[2026-01-15 19:58:41] [INFO] ============================================================
+[2026-01-15 19:58:41] [INFO] 🤖 BOT LEITOR DE PDF - EXTRATOR TIAGO TOZZI NUNES
+[2026-01-15 19:58:41] [INFO] ============================================================
+[2026-01-15 19:58:41] [INFO] 📁 Log salvo em: C:\Users\murilinxD\OneDrive\Desktop\Turibot\logs\pdf_reader_20260115_195841.log
+[2026-01-15 19:58:41] [INFO] 📂 Arquivos encontrados: 2
+[2026-01-15 19:58:41] [INFO]    • ORIGINAL_KARINA_MARIA_DE_SOUZA.pdf
+[2026-01-15 19:58:41] [INFO]    • ORIGINAL_MARLUCI_CRISTINE_DOMINGUES_DA_SILV_A.pdf
+[2026-01-15 19:58:41] [INFO] 
+[2026-01-15 19:58:41] [INFO] 
+[2026-01-15 19:58:41] [INFO] ============================================================
+[2026-01-15 19:58:41] [INFO] 📋 PROCESSANDO ARQUIVO 1/2
+[2026-01-15 19:58:41] [INFO] 📄 ORIGINAL_KARINA_MARIA_DE_SOUZA.pdf
+[2026-01-15 19:58:41] [INFO] ============================================================
+[2026-01-15 19:58:41] [INFO] 🚀 Iniciando processamento de ORIGINAL_KARINA_MARIA_DE_SOUZA.pdf
+[2026-01-15 19:58:41] [INFO] ----------------------------------------
+[2026-01-15 19:58:41] [INFO] 📄 Processando: ORIGINAL_KARINA_MARIA_DE_SOUZA.pdf
+[2026-01-15 19:58:41] [INFO]    📊 Total de páginas: 59
+[2026-01-15 19:58:41] [INFO] 🔍 Buscando por 'TIAGO TOZZI NUNES'...
+[2026-01-15 19:58:45] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-15 19:58:47] [INFO]    ✓ Encontrado na página 51
+[2026-01-15 19:58:47] [INFO]    ✓ Encontrado na página 52
+[2026-01-15 19:58:47] [INFO] ✅ Total: 2 página(s) com 'TIAGO TOZZI NUNES'
+[2026-01-15 19:58:47] [INFO] 🔍 Buscando página com 'Informação' + 'Interessado' + 'Assunto' (página 51 ou acima)...
+[2026-01-15 19:58:47] [INFO]    ✓ Encontrado na página 50 (Informação + Interessado + Assunto)
+[2026-01-15 19:58:48] [INFO]    📑 Seção extraída: páginas 50 a 51
+[2026-01-15 19:58:48] [INFO] 🔍 Buscando página com 'Informação' + 'Interessado' + 'Assunto' (página 52 ou acima)...
+[2026-01-15 19:58:48] [INFO]    ✓ Encontrado na página 50 (Informação + Interessado + Assunto)
+[2026-01-15 19:58:48] [INFO]    📑 Seção extraída: páginas 50 a 52
+[2026-01-15 19:58:48] [INFO] 🔍 Buscando páginas com 'NIT' E 'CNIS'...
+[2026-01-15 19:58:50] [INFO]    ✓ Encontrado na página 11
+[2026-01-15 19:58:51] [INFO]    ✓ Encontrado na página 12
+[2026-01-15 19:58:51] [INFO]    ✓ Encontrado na página 13
+[2026-01-15 19:58:51] [INFO]    ✓ Encontrado na página 14
+[2026-01-15 19:58:52] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-15 19:58:54] [INFO] ✅ Total: 4 página(s) com 'NIT' + 'CNIS'
+[2026-01-15 19:58:54] [INFO]    ✅ 7 página(s) selecionadas para extração
+[2026-01-15 19:58:54] [INFO] 📝 Gerando PDF consolidado...
+[2026-01-15 19:58:54] [INFO]    ✅ 7 página(s) salvas
+[2026-01-15 19:58:54] [INFO] ----------------------------------------
+[2026-01-15 19:58:54] [INFO] 🎉 PDF GERADO COM SUCESSO!
+[2026-01-15 19:58:57] [INFO] ✅ OCR disponível (AWS Textract - alta precisão para tabelas)
+[2026-01-15 19:58:57] [INFO] ============================================================
+[2026-01-15 19:58:57] [INFO] 📋 INICIANDO EXTRAÇÃO PARA JSON
+[2026-01-15 19:58:57] [INFO] ============================================================
+[2026-01-15 19:58:57] [INFO] 📊 Extraindo dados para JSON: extrato_tiago_20260115_195854.pdf
+[2026-01-15 19:58:57] [INFO] 🔍 Buscando página de 'Estas são as informações a serem prestad...'
+[2026-01-15 19:58:58] [INFO]    ✓ Página de informações encontrada: 6
+[2026-01-15 19:58:58] [INFO]    📄 Processando página 1/7
+[2026-01-15 19:58:58] [INFO]    📄 Processando página 2/7
+[2026-01-15 19:58:58] [INFO]    📄 Processando página 3/7
+[2026-01-15 19:58:58] [INFO]    📄 Processando página 4/7
+[2026-01-15 19:58:58] [INFO]    📄 Processando página 5/7
+[2026-01-15 19:58:58] [INFO]    📄 Processando página 6/7
+[2026-01-15 19:58:58] [INFO]       🔍 Aplicando OCR na página de informações (6)...
+[2026-01-15 19:59:09] [INFO]       ✓ OCR extraiu 4296 caracteres
+[2026-01-15 19:59:20] [INFO]       ✅ Textract extraiu tabela 19 linhas
+[2026-01-15 19:59:20] [INFO]       ✓ Tabela extraída: 19 linhas
+[2026-01-15 19:59:20] [INFO]       📊 Usando parser Textract para tabela estruturada
+[2026-01-15 19:59:20] [INFO]    📄 Processando página 7/7
+[2026-01-15 19:59:20] [INFO]    ✅ Extração concluída: 5 campos, 81 contribuições
+[2026-01-15 19:59:20] [INFO] 💾 JSON salvo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260115_195854.json
+[2026-01-15 19:59:20] [INFO] ============================================================
+[2026-01-15 19:59:20] [INFO] ✅ EXTRAÇÃO JSON CONCLUÍDA!
+[2026-01-15 19:59:20] [INFO] 📊 Campos extraídos: 5
+[2026-01-15 19:59:20] [INFO] 📊 Contribuições: 81
+[2026-01-15 19:59:20] [INFO] 📁 Arquivo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260115_195854.json
+[2026-01-15 19:59:20] [INFO] 👤 Cliente identificado: KARINA MARIA DE SOUZA
+[2026-01-15 19:59:20] [INFO] 📁 Criada pasta do cliente: KARINA_MARIA_DE_SOUZA
+[2026-01-15 19:59:20] [INFO] 📝 PDF movido para pasta do cliente: KARINA_MARIA_DE_SOUZA.pdf
+[2026-01-15 19:59:20] [INFO] 📝 JSON movido para pasta do cliente: KARINA_MARIA_DE_SOUZA.json
+[2026-01-15 19:59:20] [INFO] 📋 Cópia do processo original salva em: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\KARINA_MARIA_DE_SOUZA\ORIGINAL_KARINA_MARIA_DE_SOUZA.pdf
+[2026-01-15 19:59:20] [INFO] 🗑️ Arquivo original removido do input
+[2026-01-15 19:59:20] [INFO] ✅ Sucesso: ORIGINAL_KARINA_MARIA_DE_SOUZA.pdf
+[2026-01-15 19:59:20] [INFO] 
+[2026-01-15 19:59:20] [INFO] ============================================================
+[2026-01-15 19:59:20] [INFO] 📋 PROCESSANDO ARQUIVO 2/2
+[2026-01-15 19:59:20] [INFO] 📄 ORIGINAL_MARLUCI_CRISTINE_DOMINGUES_DA_SILV_A.pdf
+[2026-01-15 19:59:20] [INFO] ============================================================
+[2026-01-15 19:59:20] [INFO] 🚀 Iniciando processamento de ORIGINAL_MARLUCI_CRISTINE_DOMINGUES_DA_SILV_A.pdf
+[2026-01-15 19:59:20] [INFO] ----------------------------------------
+[2026-01-15 19:59:20] [INFO] 📄 Processando: ORIGINAL_MARLUCI_CRISTINE_DOMINGUES_DA_SILV_A.pdf
+[2026-01-15 19:59:20] [INFO]    📊 Total de páginas: 48
+[2026-01-15 19:59:20] [INFO] 🔍 Buscando por 'TIAGO TOZZI NUNES'...
+[2026-01-15 19:59:33] [INFO]    ✓ Encontrado na página 48
+[2026-01-15 19:59:34] [INFO] ✅ Total: 1 página(s) com 'TIAGO TOZZI NUNES'
+[2026-01-15 19:59:34] [INFO] 🔍 Buscando página com 'Informação' + 'Interessado' + 'Assunto' (página 48 ou acima)...
+[2026-01-15 19:59:35] [INFO]    ✓ Encontrado na página 47 (Informação + Interessado + Assunto)
+[2026-01-15 19:59:35] [INFO]    📑 Seção extraída: páginas 47 a 48
+[2026-01-15 19:59:35] [INFO] 🔍 Buscando páginas com 'NIT' E 'CNIS'...
+[2026-01-15 19:59:44] [INFO]    ✓ Encontrado na página 17
+[2026-01-15 19:59:44] [INFO]    ✓ Encontrado na página 18
+[2026-01-15 19:59:44] [INFO]    ✓ Encontrado na página 19
+[2026-01-15 19:59:44] [INFO]    ✓ Encontrado na página 20
+[2026-01-15 19:59:45] [INFO]    ✓ Encontrado na página 21
+[2026-01-15 19:59:45] [INFO]    ✓ Encontrado na página 22
+[2026-01-15 19:59:45] [INFO]    ✓ Encontrado na página 23
+[2026-01-15 19:59:45] [INFO]    ✓ Encontrado na página 24
+[2026-01-15 19:59:45] [INFO]    ✓ Encontrado na página 25
+[2026-01-15 19:59:46] [INFO]    ✓ Encontrado na página 26
+[2026-01-15 19:59:46] [INFO]    ✓ Encontrado na página 27
+[2026-01-15 19:59:49] [INFO] ✅ Total: 11 página(s) com 'NIT' + 'CNIS'
+[2026-01-15 19:59:49] [INFO]    ✅ 13 página(s) selecionadas para extração
+[2026-01-15 19:59:49] [INFO] 📝 Gerando PDF consolidado...
+[2026-01-15 19:59:50] [INFO]    ✅ 13 página(s) salvas
+[2026-01-15 19:59:50] [INFO] ----------------------------------------
+[2026-01-15 19:59:50] [INFO] 🎉 PDF GERADO COM SUCESSO!
+[2026-01-15 19:59:50] [INFO] ✅ OCR disponível (AWS Textract - alta precisão para tabelas)
+[2026-01-15 19:59:50] [INFO] ============================================================
+[2026-01-15 19:59:50] [INFO] 📋 INICIANDO EXTRAÇÃO PARA JSON
+[2026-01-15 19:59:50] [INFO] ============================================================
+[2026-01-15 19:59:50] [INFO] 📊 Extraindo dados para JSON: extrato_tiago_20260115_195949.pdf
+[2026-01-15 19:59:50] [INFO] 🔍 Buscando página de 'Estas são as informações a serem prestad...'
+[2026-01-15 19:59:51] [INFO]    ✓ Página de informações encontrada: 13
+[2026-01-15 19:59:51] [INFO]    📄 Processando página 1/13
+[2026-01-15 19:59:52] [INFO]    📄 Processando página 2/13
+[2026-01-15 19:59:52] [INFO]    📄 Processando página 3/13
+[2026-01-15 19:59:52] [INFO]    📄 Processando página 4/13
+[2026-01-15 19:59:52] [INFO]    📄 Processando página 5/13
+[2026-01-15 19:59:52] [INFO]    📄 Processando página 6/13
+[2026-01-15 19:59:52] [INFO]    📄 Processando página 7/13
+[2026-01-15 19:59:52] [INFO]    📄 Processando página 8/13
+[2026-01-15 19:59:53] [INFO]    📄 Processando página 9/13
+[2026-01-15 19:59:53] [INFO]    📄 Processando página 10/13
+[2026-01-15 19:59:53] [INFO]    📄 Processando página 11/13
+[2026-01-15 19:59:53] [INFO]    📄 Processando página 12/13
+[2026-01-15 19:59:53] [INFO]    📄 Processando página 13/13
+[2026-01-15 19:59:53] [INFO]       🔍 Aplicando OCR na página de informações (13)...
+[2026-01-15 20:00:05] [INFO]       ✓ OCR extraiu 5738 caracteres
+[2026-01-15 20:00:19] [INFO]       ✅ Textract extraiu tabela 35 linhas
+[2026-01-15 20:00:19] [INFO]       ✓ Tabela extraída: 35 linhas
+[2026-01-15 20:00:19] [INFO]       📊 Usando parser Textract para tabela estruturada
+[2026-01-15 20:00:19] [INFO]    ✅ Extração concluída: 5 campos, 319 contribuições
+[2026-01-15 20:00:20] [INFO] 💾 JSON salvo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260115_195949.json
+[2026-01-15 20:00:20] [INFO] ============================================================
+[2026-01-15 20:00:20] [INFO] ✅ EXTRAÇÃO JSON CONCLUÍDA!
+[2026-01-15 20:00:20] [INFO] 📊 Campos extraídos: 5
+[2026-01-15 20:00:20] [INFO] 📊 Contribuições: 319
+[2026-01-15 20:00:20] [INFO] 📁 Arquivo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260115_195949.json
+[2026-01-15 20:00:20] [INFO] 👤 Cliente identificado: MARLUCI CRISTINE DOMINGUES DA SILV A
+[2026-01-15 20:00:20] [INFO] 📁 Criada pasta do cliente: MARLUCI_CRISTINE_DOMINGUES_DA_SILV_A
+[2026-01-15 20:00:20] [INFO] 📝 PDF movido para pasta do cliente: MARLUCI_CRISTINE_DOMINGUES_DA_SILV_A.pdf
+[2026-01-15 20:00:20] [INFO] 📝 JSON movido para pasta do cliente: MARLUCI_CRISTINE_DOMINGUES_DA_SILV_A.json
+[2026-01-15 20:00:20] [INFO] 📋 Cópia do processo original salva em: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\MARLUCI_CRISTINE_DOMINGUES_DA_SILV_A\ORIGINAL_MARLUCI_CRISTINE_DOMINGUES_DA_SILV_A.pdf
+[2026-01-15 20:00:20] [INFO] 🗑️ Arquivo original removido do input
+[2026-01-15 20:00:20] [INFO] ✅ Sucesso: ORIGINAL_MARLUCI_CRISTINE_DOMINGUES_DA_SILV_A.pdf
+[2026-01-15 20:00:20] [INFO] 
+[2026-01-15 20:00:20] [INFO] ============================================================
+[2026-01-15 20:00:20] [INFO] 📊 RESUMO DO PROCESSAMENTO
+[2026-01-15 20:00:20] [INFO] ============================================================
+[2026-01-15 20:00:20] [INFO] ✅ Sucesso: 2 arquivo(s)
+[2026-01-15 20:00:20] [INFO] ❌ Erro: 0 arquivo(s)
+[2026-01-15 20:00:20] [INFO] 
+[2026-01-15 20:00:20] [INFO] 📁 Arquivos gerados:
+[2026-01-15 20:00:20] [INFO]    • ORIGINAL_KARINA_MARIA_DE_SOUZA.pdf → C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\KARINA_MARIA_DE_SOUZA\KARINA_MARIA_DE_SOUZA.pdf
+[2026-01-15 20:00:20] [INFO]    • ORIGINAL_MARLUCI_CRISTINE_DOMINGUES_DA_SILV_A.pdf → C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\MARLUCI_CRISTINE_DOMINGUES_DA_SILV_A\MARLUCI_CRISTINE_DOMINGUES_DA_SILV_A.pdf

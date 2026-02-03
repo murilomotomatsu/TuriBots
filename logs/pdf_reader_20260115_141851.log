@@ -1,0 +1,94 @@
+[2026-01-15 14:18:51] [INFO] 📁 Log salvo em: C:\Users\murilinxD\OneDrive\Desktop\Turibot\logs\pdf_reader_20260115_141851.log
+[2026-01-15 14:18:51] [INFO] ============================================================
+[2026-01-15 14:18:51] [INFO] 🤖 BOT LEITOR DE PDF - EXTRATOR TIAGO TOZZI NUNES
+[2026-01-15 14:18:51] [INFO] ============================================================
+[2026-01-15 14:18:51] [INFO] 📁 Log salvo em: C:\Users\murilinxD\OneDrive\Desktop\Turibot\logs\pdf_reader_20260115_141851.log
+[2026-01-15 14:18:51] [INFO] 📂 Arquivos encontrados: 1
+[2026-01-15 14:18:51] [INFO]    • ORIGINAL_ADRIANO_DE_OLIVEIRA_SIQUEIRA.pdf
+[2026-01-15 14:18:51] [INFO] 
+[2026-01-15 14:18:51] [INFO] 
+[2026-01-15 14:18:51] [INFO] ============================================================
+[2026-01-15 14:18:51] [INFO] 📋 PROCESSANDO ARQUIVO 1/1
+[2026-01-15 14:18:51] [INFO] 📄 ORIGINAL_ADRIANO_DE_OLIVEIRA_SIQUEIRA.pdf
+[2026-01-15 14:18:51] [INFO] ============================================================
+[2026-01-15 14:18:51] [INFO] 🚀 Iniciando processamento de ORIGINAL_ADRIANO_DE_OLIVEIRA_SIQUEIRA.pdf
+[2026-01-15 14:18:51] [INFO] ----------------------------------------
+[2026-01-15 14:18:51] [INFO] 📄 Processando: ORIGINAL_ADRIANO_DE_OLIVEIRA_SIQUEIRA.pdf
+[2026-01-15 14:18:51] [INFO]    📊 Total de páginas: 58
+[2026-01-15 14:18:51] [INFO] 🔍 Buscando por 'TIAGO TOZZI NUNES'...
+[2026-01-15 14:19:01] [INFO]    ✓ Encontrado na página 58
+[2026-01-15 14:19:01] [INFO] ✅ Total: 1 página(s) com 'TIAGO TOZZI NUNES'
+[2026-01-15 14:19:01] [INFO] 🔍 Buscando página com 'Informação' + 'Interessado' + 'Assunto' (página 58 ou acima)...
+[2026-01-15 14:19:02] [INFO]    ✓ Encontrado na página 56 (Informação + Interessado + Assunto)
+[2026-01-15 14:19:02] [INFO]    📑 Seção extraída: páginas 56 a 58
+[2026-01-15 14:19:02] [INFO] 🔍 Buscando páginas com 'NIT' E 'CNIS'...
+[2026-01-15 14:19:09] [INFO]    ✓ Encontrado na página 18
+[2026-01-15 14:19:09] [INFO]    ✓ Encontrado na página 19
+[2026-01-15 14:19:09] [INFO]    ✓ Encontrado na página 20
+[2026-01-15 14:19:09] [INFO]    ✓ Encontrado na página 21
+[2026-01-15 14:19:09] [INFO]    ✓ Encontrado na página 22
+[2026-01-15 14:19:10] [INFO]    ✓ Encontrado na página 23
+[2026-01-15 14:19:10] [INFO]    ✓ Encontrado na página 24
+[2026-01-15 14:19:10] [INFO]    ✓ Encontrado na página 25
+[2026-01-15 14:19:10] [INFO]    ✓ Encontrado na página 26
+[2026-01-15 14:19:10] [INFO]    ✓ Encontrado na página 27
+[2026-01-15 14:19:10] [INFO]    ✓ Encontrado na página 28
+[2026-01-15 14:19:10] [INFO]    ✓ Encontrado na página 29
+[2026-01-15 14:19:10] [INFO]    ✓ Encontrado na página 30
+[2026-01-15 14:19:12] [INFO] ✅ Total: 13 página(s) com 'NIT' + 'CNIS'
+[2026-01-15 14:19:12] [INFO]    ✅ 16 página(s) selecionadas para extração
+[2026-01-15 14:19:12] [INFO] 📝 Gerando PDF consolidado...
+[2026-01-15 14:19:12] [INFO]    ✅ 16 página(s) salvas
+[2026-01-15 14:19:12] [INFO] ----------------------------------------
+[2026-01-15 14:19:12] [INFO] 🎉 PDF GERADO COM SUCESSO!
+[2026-01-15 14:19:14] [INFO] ✅ OCR disponível (AWS Textract - alta precisão para tabelas)
+[2026-01-15 14:19:14] [INFO] ============================================================
+[2026-01-15 14:19:14] [INFO] 📋 INICIANDO EXTRAÇÃO PARA JSON
+[2026-01-15 14:19:14] [INFO] ============================================================
+[2026-01-15 14:19:14] [INFO] 📊 Extraindo dados para JSON: extrato_tiago_20260115_141912.pdf
+[2026-01-15 14:19:14] [INFO] 🔍 Buscando página de 'Estas são as informações a serem prestad...'
+[2026-01-15 14:19:15] [INFO]    ✓ Página de informações encontrada: 16
+[2026-01-15 14:19:15] [INFO]    📄 Processando página 1/16
+[2026-01-15 14:19:15] [INFO]    📄 Processando página 2/16
+[2026-01-15 14:19:15] [INFO]    📄 Processando página 3/16
+[2026-01-15 14:19:15] [INFO]    📄 Processando página 4/16
+[2026-01-15 14:19:16] [INFO]    📄 Processando página 5/16
+[2026-01-15 14:19:16] [INFO]    📄 Processando página 6/16
+[2026-01-15 14:19:16] [INFO]    📄 Processando página 7/16
+[2026-01-15 14:19:16] [INFO]    📄 Processando página 8/16
+[2026-01-15 14:19:16] [INFO]    📄 Processando página 9/16
+[2026-01-15 14:19:16] [INFO]    📄 Processando página 10/16
+[2026-01-15 14:19:16] [INFO]    📄 Processando página 11/16
+[2026-01-15 14:19:16] [INFO]    📄 Processando página 12/16
+[2026-01-15 14:19:16] [INFO]    📄 Processando página 13/16
+[2026-01-15 14:19:16] [INFO]    📄 Processando página 14/16
+[2026-01-15 14:19:17] [INFO]    📄 Processando página 15/16
+[2026-01-15 14:19:17] [INFO]    📄 Processando página 16/16
+[2026-01-15 14:19:17] [INFO]       🔍 Aplicando OCR na página de informações (16)...
+[2026-01-15 14:19:27] [INFO]       ✓ OCR extraiu 4893 caracteres
+[2026-01-15 14:19:38] [INFO]       ✅ Textract extraiu tabela 38 linhas
+[2026-01-15 14:19:38] [INFO]       ✓ Tabela extraída: 38 linhas
+[2026-01-15 14:19:38] [INFO]       📊 Usando parser Textract para tabela estruturada
+[2026-01-15 14:19:39] [INFO]    ✅ Extração concluída: 6 campos, 202 contribuições
+[2026-01-15 14:19:39] [INFO] 💾 JSON salvo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260115_141912.json
+[2026-01-15 14:19:39] [INFO] ============================================================
+[2026-01-15 14:19:39] [INFO] ✅ EXTRAÇÃO JSON CONCLUÍDA!
+[2026-01-15 14:19:39] [INFO] 📊 Campos extraídos: 5
+[2026-01-15 14:19:39] [INFO] 📊 Contribuições: 202
+[2026-01-15 14:19:39] [INFO] 📁 Arquivo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260115_141912.json
+[2026-01-15 14:19:39] [INFO] 👤 Cliente identificado: ADRIANO DE OLIVEIRA SIQUEIRA
+[2026-01-15 14:19:39] [INFO] 📁 Criada pasta do cliente: ADRIANO_DE_OLIVEIRA_SIQUEIRA
+[2026-01-15 14:19:39] [INFO] 📝 PDF movido para pasta do cliente: ADRIANO_DE_OLIVEIRA_SIQUEIRA.pdf
+[2026-01-15 14:19:39] [INFO] 📝 JSON movido para pasta do cliente: ADRIANO_DE_OLIVEIRA_SIQUEIRA.json
+[2026-01-15 14:19:39] [INFO] 📋 Cópia do processo original salva em: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\ADRIANO_DE_OLIVEIRA_SIQUEIRA\ORIGINAL_ADRIANO_DE_OLIVEIRA_SIQUEIRA.pdf
+[2026-01-15 14:19:39] [INFO] 🗑️ Arquivo original removido do input
+[2026-01-15 14:19:39] [INFO] ✅ Sucesso: ORIGINAL_ADRIANO_DE_OLIVEIRA_SIQUEIRA.pdf
+[2026-01-15 14:19:39] [INFO] 
+[2026-01-15 14:19:39] [INFO] ============================================================
+[2026-01-15 14:19:39] [INFO] 📊 RESUMO DO PROCESSAMENTO
+[2026-01-15 14:19:39] [INFO] ============================================================
+[2026-01-15 14:19:39] [INFO] ✅ Sucesso: 1 arquivo(s)
+[2026-01-15 14:19:39] [INFO] ❌ Erro: 0 arquivo(s)
+[2026-01-15 14:19:39] [INFO] 
+[2026-01-15 14:19:39] [INFO] 📁 Arquivos gerados:
+[2026-01-15 14:19:39] [INFO]    • ORIGINAL_ADRIANO_DE_OLIVEIRA_SIQUEIRA.pdf → C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\ADRIANO_DE_OLIVEIRA_SIQUEIRA\ADRIANO_DE_OLIVEIRA_SIQUEIRA.pdf

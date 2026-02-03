@@ -1,0 +1,37 @@
+[2026-01-15 20:32:57] [INFO] 📁 Log salvo em: C:\Users\murilinxD\OneDrive\Desktop\Turibot\logs\pdf_reader_20260115_203256.log
+[2026-01-15 20:32:57] [INFO] ✅ OCR disponível (AWS Textract - alta precisão para tabelas)
+[2026-01-15 20:32:57] [INFO] ============================================================
+[2026-01-15 20:32:57] [INFO] 📋 INICIANDO EXTRAÇÃO PARA JSON
+[2026-01-15 20:32:57] [INFO] ============================================================
+[2026-01-15 20:32:58] [INFO] 📊 Extraindo dados para JSON: KARINA_MARIA_DE_SOUZA.pdf
+[2026-01-15 20:32:58] [INFO] 🔍 Buscando página de 'Estas são as informações a serem prestad...'
+[2026-01-15 20:32:59] [INFO]    ✓ Página de informações encontrada: 6
+[2026-01-15 20:32:59] [INFO]    📄 Processando página 1/7
+[2026-01-15 20:32:59] [INFO]    📄 Processando página 2/7
+[2026-01-15 20:32:59] [INFO]    📄 Processando página 3/7
+[2026-01-15 20:32:59] [INFO]    📄 Processando página 4/7
+[2026-01-15 20:32:59] [INFO]    📄 Processando página 5/7
+[2026-01-15 20:32:59] [INFO]    📄 Processando página 6/7
+[2026-01-15 20:33:00] [INFO]       🔍 Aplicando OCR na página de informações (6)...
+[2026-01-15 20:33:13] [INFO]       ✓ OCR extraiu 4296 caracteres
+[2026-01-15 20:33:24] [INFO]       ✅ Textract extraiu tabela 19 linhas
+[2026-01-15 20:33:24] [INFO]       ✓ Tabela extraída: 19 linhas
+[2026-01-15 20:33:24] [INFO]       📊 Usando parser Textract para tabela estruturada
+[2026-01-15 20:33:24] [INFO]    📄 Processando página 7/7
+[2026-01-15 20:33:25] [INFO]    ✅ Extração concluída: 5 campos, 81 contribuições
+[2026-01-15 20:33:25] [INFO] 
+💾 Gerando arquivos de saída...
+[2026-01-15 20:33:25] [INFO] 💾 JSON salvo: c:\Users\murilinxD\OneDrive\Desktop\Turibot\output\KARINA_MARIA_DE_SOUZA\KARINA_MARIA_DE_SOUZA_completo.json
+[2026-01-15 20:33:25] [INFO] 💾 JSON CNIS salvo: c:\Users\murilinxD\OneDrive\Desktop\Turibot\output\KARINA_MARIA_DE_SOUZA\KARINA_MARIA_DE_SOUZA_cnis.json
+[2026-01-15 20:33:25] [INFO] 💾 JSON Receita salvo: c:\Users\murilinxD\OneDrive\Desktop\Turibot\output\KARINA_MARIA_DE_SOUZA\KARINA_MARIA_DE_SOUZA_receita.json
+[2026-01-15 20:33:25] [INFO] 💾 TXT Explicações salvo: c:\Users\murilinxD\OneDrive\Desktop\Turibot\output\KARINA_MARIA_DE_SOUZA\KARINA_MARIA_DE_SOUZA_explicacoes.txt
+[2026-01-15 20:33:25] [INFO] ============================================================
+[2026-01-15 20:33:25] [INFO] ✅ EXTRAÇÃO JSON CONCLUÍDA!
+[2026-01-15 20:33:25] [INFO] 📊 Campos extraídos: 5
+[2026-01-15 20:33:26] [INFO] 📊 Contribuições: 81
+[2026-01-15 20:33:26] [INFO] 
+📁 Arquivos gerados:
+[2026-01-15 20:33:26] [INFO]    1. Completo: KARINA_MARIA_DE_SOUZA_completo.json
+[2026-01-15 20:33:26] [INFO]    2. CNIS: KARINA_MARIA_DE_SOUZA_cnis.json
+[2026-01-15 20:33:26] [INFO]    3. Receita: KARINA_MARIA_DE_SOUZA_receita.json
+[2026-01-15 20:33:26] [INFO]    4. Explicações: KARINA_MARIA_DE_SOUZA_explicacoes.txt

@@ -1,0 +1,279 @@
+[2026-01-17 09:33:15] [INFO] 📁 Log salvo em: C:\Users\murilinxD\OneDrive\Desktop\Turibot\logs\pdf_reader_20260117_093315.log
+[2026-01-17 09:33:15] [INFO] 🚀 Iniciando processamento de ORIGINAL_ANA_DEA_LOPES_LOURES.pdf
+[2026-01-17 09:33:15] [INFO] ----------------------------------------
+[2026-01-17 09:33:15] [INFO] 📄 Processando: ORIGINAL_ANA_DEA_LOPES_LOURES.pdf
+[2026-01-17 09:33:15] [INFO]    📊 Total de páginas: 59
+[2026-01-17 09:33:15] [INFO] 🔍 Buscando por 'TIAGO TOZZI NUNES'...
+[2026-01-17 09:33:23] [INFO]    ✓ Encontrado na página 54
+[2026-01-17 09:33:23] [INFO] ✅ Total: 1 página(s) com 'TIAGO TOZZI NUNES'
+[2026-01-17 09:33:23] [INFO] 🔍 Buscando página com 'Informação' + 'Interessado' + 'Assunto' (página 54 ou acima)...
+[2026-01-17 09:33:24] [INFO]    ✓ Encontrado na página 52 (Informação + Interessado + Assunto)
+[2026-01-17 09:33:24] [INFO]    📑 Seção extraída: páginas 52 a 54
+[2026-01-17 09:33:24] [INFO] 🔍 Buscando páginas com 'NIT' E 'CNIS'...
+[2026-01-17 09:33:28] [INFO]    ✓ Encontrado na página 17
+[2026-01-17 09:33:28] [INFO]    ✓ Encontrado na página 18
+[2026-01-17 09:33:28] [INFO]    ✓ Encontrado na página 19
+[2026-01-17 09:33:28] [INFO]    ✓ Encontrado na página 20
+[2026-01-17 09:33:28] [INFO]    ✓ Encontrado na página 21
+[2026-01-17 09:33:28] [INFO]    ✓ Encontrado na página 22
+[2026-01-17 09:33:28] [INFO]    ✓ Encontrado na página 23
+[2026-01-17 09:33:28] [INFO]    ✓ Encontrado na página 24
+[2026-01-17 09:33:28] [INFO]    ✓ Encontrado na página 25
+[2026-01-17 09:33:28] [INFO]    ✓ Encontrado na página 26
+[2026-01-17 09:33:28] [INFO]    ✓ Encontrado na página 27
+[2026-01-17 09:33:28] [INFO]    ✓ Encontrado na página 28
+[2026-01-17 09:33:28] [INFO]    ✓ Encontrado na página 29
+[2026-01-17 09:33:28] [INFO]    ✓ Encontrado na página 30
+[2026-01-17 09:33:29] [INFO]    ✓ Encontrado na página 31
+[2026-01-17 09:33:29] [INFO]    ✓ Encontrado na página 32
+[2026-01-17 09:33:31] [INFO] ✅ Total: 16 página(s) com 'NIT' + 'CNIS'
+[2026-01-17 09:33:31] [INFO]    ✅ 19 página(s) selecionadas para extração
+[2026-01-17 09:33:31] [INFO] 📝 Gerando PDF consolidado...
+[2026-01-17 09:33:32] [INFO]    ✅ 19 página(s) salvas
+[2026-01-17 09:33:32] [INFO] ----------------------------------------
+[2026-01-17 09:33:32] [INFO] 🎉 PDF GERADO COM SUCESSO!
+[2026-01-17 09:33:33] [INFO] ✅ OCR disponível (AWS Textract - alta precisão para tabelas)
+[2026-01-17 09:33:33] [INFO] ============================================================
+[2026-01-17 09:33:33] [INFO] 📋 INICIANDO EXTRAÇÃO PARA JSON
+[2026-01-17 09:33:33] [INFO] ============================================================
+[2026-01-17 09:33:33] [INFO] 📊 Extraindo dados para JSON: extrato_tiago_20260117_093332.pdf
+[2026-01-17 09:33:33] [INFO] 🔍 Buscando página de 'Estas são as informações a serem prestad...'
+[2026-01-17 09:33:34] [INFO]    ✓ Página de informações encontrada: 19
+[2026-01-17 09:33:34] [INFO]    📄 Processando página 1/19
+[2026-01-17 09:33:34] [INFO]    📄 Processando página 2/19
+[2026-01-17 09:33:34] [INFO]    📄 Processando página 3/19
+[2026-01-17 09:33:34] [INFO]    📄 Processando página 4/19
+[2026-01-17 09:33:34] [INFO]    📄 Processando página 5/19
+[2026-01-17 09:33:34] [INFO]    📄 Processando página 6/19
+[2026-01-17 09:33:34] [INFO]    📄 Processando página 7/19
+[2026-01-17 09:33:35] [INFO]    📄 Processando página 8/19
+[2026-01-17 09:33:35] [INFO]    📄 Processando página 9/19
+[2026-01-17 09:33:35] [INFO]    📄 Processando página 10/19
+[2026-01-17 09:33:35] [INFO]    📄 Processando página 11/19
+[2026-01-17 09:33:35] [INFO]    📄 Processando página 12/19
+[2026-01-17 09:33:35] [INFO]    📄 Processando página 13/19
+[2026-01-17 09:33:35] [INFO]    📄 Processando página 14/19
+[2026-01-17 09:33:35] [INFO]    📄 Processando página 15/19
+[2026-01-17 09:33:35] [INFO]    📄 Processando página 16/19
+[2026-01-17 09:33:35] [INFO]    📄 Processando página 17/19
+[2026-01-17 09:33:35] [INFO]    📄 Processando página 18/19
+[2026-01-17 09:33:35] [INFO]    📄 Processando página 19/19
+[2026-01-17 09:33:35] [INFO]       🔍 Aplicando OCR na página de informações (19)...
+[2026-01-17 09:33:47] [INFO]       ✓ OCR extraiu 6389 caracteres
+[2026-01-17 09:34:06] [INFO]       ✅ Textract extraiu tabela 51 linhas
+[2026-01-17 09:34:06] [INFO]       ✓ Tabela extraída: 51 linhas
+[2026-01-17 09:34:06] [INFO]       📊 Usando parser Textract para tabela estruturada
+[2026-01-17 09:34:06] [INFO]    ✅ Extração concluída: 6 campos, 123 contribuições
+[2026-01-17 09:34:06] [INFO] 
+💾 Gerando arquivos de saída...
+[2026-01-17 09:34:06] [INFO] 💾 JSON salvo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260117_093332_completo.json
+[2026-01-17 09:34:06] [INFO] 💾 JSON CNIS salvo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260117_093332_cnis.json
+[2026-01-17 09:34:06] [INFO] 💾 JSON Receita salvo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260117_093332_receita.json
+[2026-01-17 09:34:06] [INFO] 💾 TXT Explicações salvo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260117_093332_explicacoes.txt
+[2026-01-17 09:34:06] [INFO] ============================================================
+[2026-01-17 09:34:06] [INFO] ✅ EXTRAÇÃO JSON CONCLUÍDA!
+[2026-01-17 09:34:06] [INFO] 📊 Campos extraídos: 5
+[2026-01-17 09:34:06] [INFO] 📊 Contribuições: 123
+[2026-01-17 09:34:06] [INFO] 
+📁 Arquivos gerados:
+[2026-01-17 09:34:06] [INFO]    1. Completo: extrato_tiago_20260117_093332_completo.json
+[2026-01-17 09:34:06] [INFO]    2. CNIS: extrato_tiago_20260117_093332_cnis.json
+[2026-01-17 09:34:06] [INFO]    3. Receita: extrato_tiago_20260117_093332_receita.json
+[2026-01-17 09:34:06] [INFO]    4. Explicações: extrato_tiago_20260117_093332_explicacoes.txt
+[2026-01-17 09:34:06] [INFO] 👤 Cliente identificado: ANA DEA LOPES LOURES
+[2026-01-17 09:34:06] [INFO] 📁 Criada pasta do cliente: ANA_DEA_LOPES_LOURES
+[2026-01-17 09:34:06] [INFO] 📝 PDF movido para pasta do cliente: ANA_DEA_LOPES_LOURES.pdf
+[2026-01-17 09:34:07] [INFO] 📝 COMPLETO movido: ANA_DEA_LOPES_LOURES_completo.json
+[2026-01-17 09:34:07] [INFO] 📝 CNIS movido: ANA_DEA_LOPES_LOURES_cnis.json
+[2026-01-17 09:34:07] [INFO] 📝 RECEITA movido: ANA_DEA_LOPES_LOURES_receita.json
+[2026-01-17 09:34:07] [INFO] 📝 EXPLICACOES movido: ANA_DEA_LOPES_LOURES_explicacoes.txt
+[2026-01-17 09:34:07] [INFO] 📋 Cópia do processo original salva em: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\ANA_DEA_LOPES_LOURES\ORIGINAL_ANA_DEA_LOPES_LOURES.pdf
+[2026-01-17 09:34:07] [INFO] 🗑️ Arquivo original removido do input
+[2026-01-17 09:34:23] [INFO] 🚀 Iniciando processamento de 5000007-05.2026.4.03.6327.pdf
+[2026-01-17 09:34:23] [INFO] ----------------------------------------
+[2026-01-17 09:34:23] [INFO] 📄 Processando: 5000007-05.2026.4.03.6327.pdf
+[2026-01-17 09:34:23] [INFO]    📊 Total de páginas: 67
+[2026-01-17 09:34:23] [INFO] 🔍 Buscando por 'TIAGO TOZZI NUNES'...
+[2026-01-17 09:34:24] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:24] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:24] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:24] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:24] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:24] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:24] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:34:25] [WARNING] ❌ 'TIAGO TOZZI NUNES' não encontrado em nenhuma página
+[2026-01-17 09:34:25] [WARNING] ⚠️ 'TIAGO TOZZI NUNES' não encontrado - será desclassificado
+[2026-01-17 09:34:25] [INFO] 📦 Movendo para pasta de desclassificados...
+[2026-01-17 09:34:25] [INFO] ✅ Arquivo desclassificado: 5000007-05.2026.4.03.6327.pdf
+[2026-01-17 09:34:25] [INFO] 📁 Movido para: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\desclassificados\5000007-05.2026.4.03.6327.pdf
+[2026-01-17 09:34:25] [INFO] 📝 Log criado: 5000007-05.2026.4.03.6327_motivo.txt
+[2026-01-17 09:35:35] [INFO] 🚀 Iniciando processamento de 5000007-05.2026.4.03.6327.pdf
+[2026-01-17 09:35:35] [INFO] ----------------------------------------
+[2026-01-17 09:35:35] [INFO] 📄 Processando: 5000007-05.2026.4.03.6327.pdf
+[2026-01-17 09:35:35] [INFO]    📊 Total de páginas: 67
+[2026-01-17 09:35:35] [INFO] 🔍 Buscando por 'TIAGO TOZZI NUNES'...
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:37] [WARNING] ❌ 'TIAGO TOZZI NUNES' não encontrado em nenhuma página
+[2026-01-17 09:35:37] [WARNING] ⚠️ 'TIAGO TOZZI NUNES' não encontrado - será desclassificado
+[2026-01-17 09:35:37] [INFO] 📦 Movendo para pasta de desclassificados...
+[2026-01-17 09:35:37] [INFO] ✅ Arquivo desclassificado: 5000007-05.2026.4.03.6327.pdf
+[2026-01-17 09:35:37] [INFO] 📁 Movido para: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\desclassificados\5000007-05.2026.4.03.6327.pdf
+[2026-01-17 09:35:37] [INFO] 📝 Log criado: 5000007-05.2026.4.03.6327_motivo.txt
+[2026-01-17 09:35:37] [INFO] 🚀 Iniciando processamento de ORIGINAL_MARCUS_VINICIUS_CAMPOS_CORREA.pdf
+[2026-01-17 09:35:37] [INFO] ----------------------------------------
+[2026-01-17 09:35:37] [INFO] 📄 Processando: ORIGINAL_MARCUS_VINICIUS_CAMPOS_CORREA.pdf
+[2026-01-17 09:35:37] [INFO]    📊 Total de páginas: 81
+[2026-01-17 09:35:37] [INFO] 🔍 Buscando por 'TIAGO TOZZI NUNES'...
+[2026-01-17 09:35:41] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:43] [INFO]    ✓ Encontrado na página 77
+[2026-01-17 09:35:43] [INFO] ✅ Total: 1 página(s) com 'TIAGO TOZZI NUNES'
+[2026-01-17 09:35:43] [INFO] 🔍 Buscando página com 'Informação' + 'Interessado' + 'Assunto' (página 77 ou acima)...
+[2026-01-17 09:35:43] [INFO]    ✓ Encontrado na página 75 (Informação + Interessado + Assunto)
+[2026-01-17 09:35:43] [INFO]    📑 Seção extraída: páginas 75 a 77
+[2026-01-17 09:35:43] [INFO] 🔍 Buscando páginas com 'NIT' E 'CNIS'...
+[2026-01-17 09:35:45] [INFO]    ✓ Encontrado na página 11
+[2026-01-17 09:35:45] [INFO]    ✓ Encontrado na página 12
+[2026-01-17 09:35:45] [INFO]    ✓ Encontrado na página 13
+[2026-01-17 09:35:45] [INFO]    ✓ Encontrado na página 14
+[2026-01-17 09:35:45] [INFO]    ✓ Encontrado na página 15
+[2026-01-17 09:35:45] [INFO]    ✓ Encontrado na página 16
+[2026-01-17 09:35:45] [INFO]    ✓ Encontrado na página 17
+[2026-01-17 09:35:45] [INFO]    ✓ Encontrado na página 18
+[2026-01-17 09:35:46] [INFO]    ✓ Encontrado na página 19
+[2026-01-17 09:35:46] [INFO]    ✓ Encontrado na página 20
+[2026-01-17 09:35:46] [INFO]    ✓ Encontrado na página 21
+[2026-01-17 09:35:46] [INFO]    ✓ Encontrado na página 22
+[2026-01-17 09:35:46] [INFO]    ✓ Encontrado na página 23
+[2026-01-17 09:35:47] [WARNING] ⚠️ Erro ao extrair texto da página: 'bbox'
+[2026-01-17 09:35:50] [INFO] ✅ Total: 13 página(s) com 'NIT' + 'CNIS'
+[2026-01-17 09:35:50] [INFO]    ✅ 16 página(s) selecionadas para extração
+[2026-01-17 09:35:50] [INFO] 📝 Gerando PDF consolidado...
+[2026-01-17 09:35:50] [INFO]    ✅ 16 página(s) salvas
+[2026-01-17 09:35:50] [INFO] ----------------------------------------
+[2026-01-17 09:35:50] [INFO] 🎉 PDF GERADO COM SUCESSO!
+[2026-01-17 09:35:50] [INFO] ✅ OCR disponível (AWS Textract - alta precisão para tabelas)
+[2026-01-17 09:35:50] [INFO] ============================================================
+[2026-01-17 09:35:50] [INFO] 📋 INICIANDO EXTRAÇÃO PARA JSON
+[2026-01-17 09:35:50] [INFO] ============================================================
+[2026-01-17 09:35:50] [INFO] 📊 Extraindo dados para JSON: extrato_tiago_20260117_093550.pdf
+[2026-01-17 09:35:50] [INFO] 🔍 Buscando página de 'Estas são as informações a serem prestad...'
+[2026-01-17 09:35:51] [INFO]    ✓ Página de informações encontrada: 16
+[2026-01-17 09:35:51] [INFO]    📄 Processando página 1/16
+[2026-01-17 09:35:51] [INFO]    📄 Processando página 2/16
+[2026-01-17 09:35:51] [INFO]    📄 Processando página 3/16
+[2026-01-17 09:35:51] [INFO]    📄 Processando página 4/16
+[2026-01-17 09:35:51] [INFO]    📄 Processando página 5/16
+[2026-01-17 09:35:51] [INFO]    📄 Processando página 6/16
+[2026-01-17 09:35:52] [INFO]    📄 Processando página 7/16
+[2026-01-17 09:35:52] [INFO]    📄 Processando página 8/16
+[2026-01-17 09:35:52] [INFO]    📄 Processando página 9/16
+[2026-01-17 09:35:52] [INFO]    📄 Processando página 10/16
+[2026-01-17 09:35:52] [INFO]    📄 Processando página 11/16
+[2026-01-17 09:35:52] [INFO]    📄 Processando página 12/16
+[2026-01-17 09:35:52] [INFO]    📄 Processando página 13/16
+[2026-01-17 09:35:52] [INFO]    📄 Processando página 14/16
+[2026-01-17 09:35:52] [INFO]    📄 Processando página 15/16
+[2026-01-17 09:35:52] [INFO]    📄 Processando página 16/16
+[2026-01-17 09:35:52] [INFO]       🔍 Aplicando OCR na página de informações (16)...
+[2026-01-17 09:36:05] [INFO]       ✓ OCR extraiu 6554 caracteres
+[2026-01-17 09:36:18] [INFO]       ✅ Textract extraiu tabela 57 linhas
+[2026-01-17 09:36:18] [INFO]       ✓ Tabela extraída: 57 linhas
+[2026-01-17 09:36:18] [INFO]       📊 Usando parser Textract para tabela estruturada
+[2026-01-17 09:36:18] [INFO]    ✅ Extração concluída: 5 campos, 359 contribuições
+[2026-01-17 09:36:18] [INFO] 
+💾 Gerando arquivos de saída...
+[2026-01-17 09:36:18] [INFO] 💾 JSON salvo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260117_093550_completo.json
+[2026-01-17 09:36:18] [INFO] 💾 JSON CNIS salvo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260117_093550_cnis.json
+[2026-01-17 09:36:18] [INFO] 💾 JSON Receita salvo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260117_093550_receita.json
+[2026-01-17 09:36:18] [INFO] 💾 TXT Explicações salvo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260117_093550_explicacoes.txt
+[2026-01-17 09:36:18] [INFO] ============================================================
+[2026-01-17 09:36:18] [INFO] ✅ EXTRAÇÃO JSON CONCLUÍDA!
+[2026-01-17 09:36:18] [INFO] 📊 Campos extraídos: 5
+[2026-01-17 09:36:18] [INFO] 📊 Contribuições: 359
+[2026-01-17 09:36:18] [INFO] 
+📁 Arquivos gerados:
+[2026-01-17 09:36:18] [INFO]    1. Completo: extrato_tiago_20260117_093550_completo.json
+[2026-01-17 09:36:19] [INFO]    2. CNIS: extrato_tiago_20260117_093550_cnis.json
+[2026-01-17 09:36:19] [INFO]    3. Receita: extrato_tiago_20260117_093550_receita.json
+[2026-01-17 09:36:19] [INFO]    4. Explicações: extrato_tiago_20260117_093550_explicacoes.txt
+[2026-01-17 09:36:19] [INFO] 👤 Cliente identificado: MARCUS VINICIUS CAMPOS CORREA
+[2026-01-17 09:36:19] [INFO] 📁 Criada pasta do cliente: MARCUS_VINICIUS_CAMPOS_CORREA
+[2026-01-17 09:36:19] [INFO] 📝 PDF movido para pasta do cliente: MARCUS_VINICIUS_CAMPOS_CORREA.pdf
+[2026-01-17 09:36:19] [INFO] 📝 COMPLETO movido: MARCUS_VINICIUS_CAMPOS_CORREA_completo.json
+[2026-01-17 09:36:19] [INFO] 📝 CNIS movido: MARCUS_VINICIUS_CAMPOS_CORREA_cnis.json
+[2026-01-17 09:36:19] [INFO] 📝 RECEITA movido: MARCUS_VINICIUS_CAMPOS_CORREA_receita.json
+[2026-01-17 09:36:19] [INFO] 📝 EXPLICACOES movido: MARCUS_VINICIUS_CAMPOS_CORREA_explicacoes.txt
+[2026-01-17 09:36:19] [INFO] 📋 Cópia do processo original salva em: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\MARCUS_VINICIUS_CAMPOS_CORREA\ORIGINAL_MARCUS_VINICIUS_CAMPOS_CORREA.pdf
+[2026-01-17 09:36:20] [INFO] 🗑️ Arquivo original removido do input

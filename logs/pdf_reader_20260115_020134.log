@@ -1,0 +1,78 @@
+[2026-01-15 02:01:34] [INFO] 📁 Log salvo em: C:\Users\murilinxD\OneDrive\Desktop\Turibot\logs\pdf_reader_20260115_020134.log
+[2026-01-15 02:01:34] [INFO] 🚀 Iniciando processamento de PROCESSO_ 5036100-16.2024.4.03.6301 - CUMPRIMENTO DE SENTENÇA CONTRA A FAZENDA PÚBLICA - 5036100-16.2024.4.03.6301-1764039579363-541495-processo.pdf
+[2026-01-15 02:01:34] [INFO] ----------------------------------------
+[2026-01-15 02:01:34] [INFO] 📄 Processando: PROCESSO_ 5036100-16.2024.4.03.6301 - CUMPRIMENTO DE SENTENÇA CONTRA A FAZENDA PÚBLICA - 5036100-16.2024.4.03.6301-1764039579363-541495-processo.pdf
+[2026-01-15 02:01:34] [INFO]    📊 Total de páginas: 20
+[2026-01-15 02:01:34] [INFO] 🔍 Buscando por 'TIAGO TOZZI NUNES'...
+[2026-01-15 02:01:35] [INFO]    ✓ Encontrado na página 20
+[2026-01-15 02:01:35] [INFO] ✅ Total: 1 página(s) com 'TIAGO TOZZI NUNES'
+[2026-01-15 02:01:35] [INFO] 🔍 Buscando página com 'Informação' + 'Interessado' + 'Assunto' (página 20 ou acima)...
+[2026-01-15 02:01:35] [INFO]    ✓ Encontrado na página 18 (Informação + Interessado + Assunto)
+[2026-01-15 02:01:35] [INFO]    📑 Seção extraída: páginas 18 a 20
+[2026-01-15 02:01:35] [INFO] 🔍 Buscando páginas com 'NIT' E 'CNIS'...
+[2026-01-15 02:01:36] [INFO]    ✓ Encontrado na página 1
+[2026-01-15 02:01:36] [INFO]    ✓ Encontrado na página 2
+[2026-01-15 02:01:36] [INFO]    ✓ Encontrado na página 3
+[2026-01-15 02:01:36] [INFO]    ✓ Encontrado na página 4
+[2026-01-15 02:01:36] [INFO]    ✓ Encontrado na página 5
+[2026-01-15 02:01:36] [INFO]    ✓ Encontrado na página 6
+[2026-01-15 02:01:36] [INFO]    ✓ Encontrado na página 7
+[2026-01-15 02:01:36] [INFO]    ✓ Encontrado na página 8
+[2026-01-15 02:01:36] [INFO]    ✓ Encontrado na página 9
+[2026-01-15 02:01:36] [INFO]    ✓ Encontrado na página 10
+[2026-01-15 02:01:36] [INFO]    ✓ Encontrado na página 11
+[2026-01-15 02:01:37] [INFO]    ✓ Encontrado na página 12
+[2026-01-15 02:01:37] [INFO]    ✓ Encontrado na página 13
+[2026-01-15 02:01:37] [INFO]    ✓ Encontrado na página 14
+[2026-01-15 02:01:37] [INFO]    ✓ Encontrado na página 15
+[2026-01-15 02:01:37] [INFO]    ✓ Encontrado na página 16
+[2026-01-15 02:01:37] [INFO]    ✓ Encontrado na página 17
+[2026-01-15 02:01:37] [INFO] ✅ Total: 17 página(s) com 'NIT' + 'CNIS'
+[2026-01-15 02:01:37] [INFO]    ✅ 20 página(s) selecionadas para extração
+[2026-01-15 02:01:37] [INFO] 📝 Gerando PDF consolidado...
+[2026-01-15 02:01:37] [INFO]    ✅ 20 página(s) salvas
+[2026-01-15 02:01:37] [INFO] ----------------------------------------
+[2026-01-15 02:01:37] [INFO] 🎉 PDF GERADO COM SUCESSO!
+[2026-01-15 02:01:38] [INFO] ✅ OCR disponível (Tesseract)
+[2026-01-15 02:01:38] [INFO] ============================================================
+[2026-01-15 02:01:38] [INFO] 📋 INICIANDO EXTRAÇÃO PARA JSON
+[2026-01-15 02:01:38] [INFO] ============================================================
+[2026-01-15 02:01:38] [INFO] 📊 Extraindo dados para JSON: extrato_tiago_20260115_020137.pdf
+[2026-01-15 02:01:38] [INFO] 🔍 Buscando página de 'Estas são as informações a serem prestad...'
+[2026-01-15 02:01:39] [INFO]    ✓ Página de informações encontrada: 20
+[2026-01-15 02:01:39] [INFO]    📄 Processando página 1/20
+[2026-01-15 02:01:39] [INFO]    📄 Processando página 2/20
+[2026-01-15 02:01:39] [INFO]    📄 Processando página 3/20
+[2026-01-15 02:01:39] [INFO]    📄 Processando página 4/20
+[2026-01-15 02:01:39] [INFO]    📄 Processando página 5/20
+[2026-01-15 02:01:39] [INFO]    📄 Processando página 6/20
+[2026-01-15 02:01:39] [INFO]    📄 Processando página 7/20
+[2026-01-15 02:01:39] [INFO]    📄 Processando página 8/20
+[2026-01-15 02:01:39] [INFO]    📄 Processando página 9/20
+[2026-01-15 02:01:39] [INFO]    📄 Processando página 10/20
+[2026-01-15 02:01:39] [INFO]    📄 Processando página 11/20
+[2026-01-15 02:01:39] [INFO]    📄 Processando página 12/20
+[2026-01-15 02:01:39] [INFO]    📄 Processando página 13/20
+[2026-01-15 02:01:40] [INFO]    📄 Processando página 14/20
+[2026-01-15 02:01:40] [INFO]    📄 Processando página 15/20
+[2026-01-15 02:01:40] [INFO]    📄 Processando página 16/20
+[2026-01-15 02:01:40] [INFO]    📄 Processando página 17/20
+[2026-01-15 02:01:40] [INFO]    📄 Processando página 18/20
+[2026-01-15 02:01:40] [INFO]    📄 Processando página 19/20
+[2026-01-15 02:01:40] [INFO]    📄 Processando página 20/20
+[2026-01-15 02:01:40] [INFO]       🔍 Aplicando OCR na página de informações (20)...
+[2026-01-15 02:01:52] [INFO]       ✓ OCR extraiu 7588 caracteres
+[2026-01-15 02:02:05] [INFO]       ✓ Tabela extraída: 23 linhas
+[2026-01-15 02:02:05] [INFO]    ✅ Extração concluída: 5 campos, 323 contribuições
+[2026-01-15 02:02:05] [INFO] 💾 JSON salvo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260115_020137.json
+[2026-01-15 02:02:05] [INFO] ============================================================
+[2026-01-15 02:02:05] [INFO] ✅ EXTRAÇÃO JSON CONCLUÍDA!
+[2026-01-15 02:02:05] [INFO] 📊 Campos extraídos: 5
+[2026-01-15 02:02:05] [INFO] 📊 Contribuições: 323
+[2026-01-15 02:02:05] [INFO] 📁 Arquivo: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\extrato_tiago_20260115_020137.json
+[2026-01-15 02:02:05] [INFO] 👤 Cliente identificado: ADRIANO CARBONIERI BREDIS
+[2026-01-15 02:02:05] [INFO] 📁 Criada pasta do cliente: ADRIANO_CARBONIERI_BREDIS
+[2026-01-15 02:02:05] [INFO] 📝 PDF movido para pasta do cliente: ADRIANO_CARBONIERI_BREDIS.pdf
+[2026-01-15 02:02:05] [INFO] 📝 JSON movido para pasta do cliente: ADRIANO_CARBONIERI_BREDIS.json
+[2026-01-15 02:02:05] [INFO] 📋 Cópia do processo original salva em: C:\Users\murilinxD\OneDrive\Desktop\Turibot\output\ADRIANO_CARBONIERI_BREDIS\ORIGINAL_ADRIANO_CARBONIERI_BREDIS.pdf
+[2026-01-15 02:02:05] [INFO] 🗑️ Arquivo original removido do input
